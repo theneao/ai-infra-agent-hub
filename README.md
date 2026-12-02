@@ -25,9 +25,9 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,007 | 2026-12-02 | C/C++ 推理、量化和本地部署。 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,032 | 2026-12-02 | 请求调度、分页 KV、前缀缓存、分布式执行。 |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,293 | 2026-12-02 | 前缀复用、调度与多模态推理。 |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,008 | 2026-12-02 | C/C++ 推理、量化和本地部署。 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,034 | 2026-12-02 | 请求调度、分页 KV、前缀缓存、分布式执行。 |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,295 | 2026-12-02 | 前缀复用、调度与多模态推理。 |
 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | 15,179 | 2026-12-02 | GPU 推理优化、量化与部署。 |
 | [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | 8,167 | 2026-12-02 | 模型压缩、部署与服务对比。 |
 

@@ -35,8 +35,8 @@
   {
     "repo": "vllm-project/vllm",
     "url": "https://github.com/vllm-project/vllm",
-    "stars": 98032,
-    "pushed_at": "2026-12-02T12:29:02Z",
+    "stars": 98034,
+    "pushed_at": "2026-12-02T12:35:13Z",
     "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
     "checked_at": "2026-12-02",
     "category": "生产框架",
@@ -46,7 +46,7 @@
   {
     "repo": "sgl-project/sglang",
     "url": "https://github.com/sgl-project/sglang",
-    "stars": 39293,
+    "stars": 39295,
     "pushed_at": "2026-12-02T12:08:17Z",
     "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
     "checked_at": "2026-12-02",
@@ -58,7 +58,7 @@
     "repo": "NVIDIA/TensorRT-LLM",
     "url": "https://github.com/NVIDIA/TensorRT-LLM",
     "stars": 15179,
-    "pushed_at": "2026-12-02T11:43:40Z",
+    "pushed_at": "2026-12-02T12:35:09Z",
     "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
     "checked_at": "2026-12-02",
     "category": "生产框架",
@@ -79,7 +79,7 @@
   {
     "repo": "ggml-org/llama.cpp",
     "url": "https://github.com/ggml-org/llama.cpp",
-    "stars": 137007,
+    "stars": 137008,
     "pushed_at": "2026-12-02T12:04:33Z",
     "description": "LLM inference in C/C++",
     "checked_at": "2026-12-02",
