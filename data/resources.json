@@ -36,7 +36,7 @@
     "repo": "vllm-project/vllm",
     "url": "https://github.com/vllm-project/vllm",
     "stars": 98032,
-    "pushed_at": "2026-12-02T12:25:10Z",
+    "pushed_at": "2026-12-02T12:29:02Z",
     "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
     "checked_at": "2026-12-02",
     "category": "生产框架",
@@ -101,7 +101,7 @@
   {
     "repo": "kvcache-ai/Mooncake",
     "url": "https://github.com/kvcache-ai/Mooncake",
-    "stars": 7182,
+    "stars": 7183,
     "pushed_at": "2026-12-02T11:51:18Z",
     "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
     "checked_at": "2026-12-02",

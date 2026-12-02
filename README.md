@@ -41,7 +41,7 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | 7,182 | 2026-12-02 | KV 传输、缓存与 PD 分离。 |
+| [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | 7,183 | 2026-12-02 | KV 传输、缓存与 PD 分离。 |
 
 ### 论文索引
 
