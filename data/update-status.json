@@ -2,5 +2,16 @@
   "checked_at": "2026-12-02",
   "added": 4,
   "failed_sources": [],
-  "notes": "首批种子收录；每日搜索任务尚待仓库创建后配置。"
+  "notes": "首批种子已收录；每日面经搜索已启用，首次计划 2026-12-03 上午约 08:00（北京时间）；GitHub Actions 首次刷新运行成功。",
+  "daily_search": {
+    "enabled": true,
+    "timezone": "Asia/Shanghai",
+    "approximate_hour": 8,
+    "first_scheduled_date": "2026-12-03"
+  },
+  "metadata_refresh": {
+    "enabled": true,
+    "cron_utc": "17 1 * * *",
+    "first_run": "success"
+  }
 }
