@@ -1,0 +1,37 @@
+{
+  "window_start": "2026-06-01",
+  "window_end": "2026-12-02",
+  "checked_at": "2026-12-02",
+  "added": 15,
+  "total_sources": 24,
+  "coverage_note": "公开网页集中回补，非全网穷尽；按coverage_date（面试日期优先，其次原帖日期，再次明确标注的二次报道日期）建立月份索引。日期不明单列。",
+  "pending": [
+    {
+      "title": "字节9.3 Agent开发一面",
+      "url": "https://www.nowcoder.com/discuss/925342611194286080",
+      "status": "仅标题/索引，原帖本次未返回正文，不纳入热门统计"
+    },
+    {
+      "title": "华为ICTBG云软件研发部训推系统实习面经",
+      "url": "https://www.nowcoder.com/feed/main/detail/ca63dbe6e45842728251eaa72aed09b3",
+      "status": "仅索引，原帖本次未返回正文"
+    },
+    {
+      "title": "科大讯飞推理工程部AI Infra一面",
+      "url": "https://www.nowcoder.com/discuss/944283905056665600",
+      "status": "仅摘要，原帖未稳定返回正文"
+    }
+  ],
+  "platform_observations": [
+    {
+      "platform": "小红书",
+      "status": "unreadable_links",
+      "note": "尝试从公开索引回查3条来源，均返回无效链接错误页；未作为已读面经收录，未保存链接中的会话/签名参数。"
+    },
+    {
+      "platform": "脉脉",
+      "status": "no_verified_match",
+      "note": "限定站点检索未获得可核验匹配原帖。"
+    }
+  ]
+}
