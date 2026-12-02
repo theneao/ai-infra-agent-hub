@@ -1,0 +1,82 @@
+[
+  {
+    "id": "seed-001",
+    "track": "infra",
+    "company": "字节跳动",
+    "title": "字节校招 AI infra后端面经",
+    "url": "https://www.nowcoder.com/feed/main/detail/45814e935b894c4fb13d5a72c81e23a6",
+    "published_at": null,
+    "interview_date": null,
+    "discovered_at": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖；经历真实性未独立证实",
+    "tags": [
+      "推理加速",
+      "量化",
+      "KV Cache",
+      "前缀缓存"
+    ],
+    "summary": "围绕推理性能与缓存机制展开，也涉及 Agent 模块设计。"
+  },
+  {
+    "id": "seed-002",
+    "track": "infra",
+    "company": "字节跳动",
+    "title": "字节AI Infra实习面经 喜提人才库",
+    "url": "https://www.nowcoder.com/feed/main/detail/b99b6a7c7ff54453a2451d43488ade5a",
+    "published_at": null,
+    "interview_date": null,
+    "discovered_at": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖；页面仅展示月日，年份未确认",
+    "tags": [
+      "Python GIL",
+      "IPC",
+      "All-Reduce",
+      "张量并行"
+    ],
+    "summary": "侧重 Python 运行时、通信与张量布局基础。"
+  },
+  {
+    "id": "seed-003",
+    "track": "agent",
+    "company": "阿里巴巴",
+    "title": "阿里面经-阿里AI Agent开发岗面经-01",
+    "url": "https://www.nowcoder.com/discuss/923739430513299456",
+    "published_at": null,
+    "interview_date": "2026-08-17",
+    "discovered_at": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "source_type": "二次汇总",
+    "verification": "已读取汇总正文；日期为其中一场自报面试日期，非帖子发布日期",
+    "tags": [
+      "RAG",
+      "Memory",
+      "工具调用",
+      "容错"
+    ],
+    "summary": "汇总不同场次，覆盖检索、记忆、工具可靠性和效果评估。"
+  },
+  {
+    "id": "seed-004",
+    "track": "agent",
+    "company": "字节跳动",
+    "title": "字节跳动 AI Agent研发工程师｜AI算力基础设施 27秋招面经",
+    "url": "https://api-cdn.nowcoder.com/discuss/930155293864914944",
+    "published_at": null,
+    "interview_date": null,
+    "discovered_at": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖；经历真实性未独立证实",
+    "tags": [
+      "Agent Runtime",
+      "Harness",
+      "Sandbox",
+      "MySQL"
+    ],
+    "summary": "将 Agent 运行机制与后端基础串联，适合 Infra 与 Agent 交叉方向。"
+  }
+]

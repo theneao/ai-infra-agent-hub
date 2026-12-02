@@ -1,0 +1,134 @@
+[
+  {
+    "repo": "GeeeekExplorer/nano-vllm",
+    "url": "https://github.com/GeeeekExplorer/nano-vllm",
+    "stars": 16667,
+    "pushed_at": "2026-04-26T05:10:12Z",
+    "description": "Nano vLLM",
+    "checked_at": "2026-12-02",
+    "category": "学习实现",
+    "level": "入门",
+    "learn": "读请求生命周期、调度与 KV 管理；实现一个最小实验。"
+  },
+  {
+    "repo": "sgl-project/mini-sglang",
+    "url": "https://github.com/sgl-project/mini-sglang",
+    "stars": 5693,
+    "pushed_at": "2026-05-17T12:37:42Z",
+    "description": "A compact implementation of SGLang, designed to demystify the complexities of modern LLM serving systems.",
+    "checked_at": "2026-12-02",
+    "category": "学习实现",
+    "level": "入门进阶",
+    "learn": "结合 SGLang 理解简化服务引擎；与生产实现对照。"
+  },
+  {
+    "repo": "datawhalechina/zero-to-sglang",
+    "url": "https://github.com/datawhalechina/zero-to-sglang",
+    "stars": 2423,
+    "pushed_at": "2026-12-02T03:18:18Z",
+    "description": "Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your first PR. Available in English and Chinese.",
+    "checked_at": "2026-12-02",
+    "category": "系统课程",
+    "level": "入门进阶",
+    "learn": "按中英双语课程从推理概念走到源码和贡献。"
+  },
+  {
+    "repo": "vllm-project/vllm",
+    "url": "https://github.com/vllm-project/vllm",
+    "stars": 97988,
+    "pushed_at": "2026-12-02T02:58:34Z",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "checked_at": "2026-12-02",
+    "category": "生产框架",
+    "level": "进阶",
+    "learn": "请求调度、分页 KV、前缀缓存、分布式执行。"
+  },
+  {
+    "repo": "sgl-project/sglang",
+    "url": "https://github.com/sgl-project/sglang",
+    "stars": 39275,
+    "pushed_at": "2026-12-02T03:36:25Z",
+    "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+    "checked_at": "2026-12-02",
+    "category": "生产框架",
+    "level": "进阶",
+    "learn": "前缀复用、调度与多模态推理。"
+  },
+  {
+    "repo": "NVIDIA/TensorRT-LLM",
+    "url": "https://github.com/NVIDIA/TensorRT-LLM",
+    "stars": 15173,
+    "pushed_at": "2026-12-02T02:55:56Z",
+    "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
+    "checked_at": "2026-12-02",
+    "category": "生产框架",
+    "level": "进阶",
+    "learn": "GPU 推理优化、量化与部署。"
+  },
+  {
+    "repo": "InternLM/lmdeploy",
+    "url": "https://github.com/InternLM/lmdeploy",
+    "stars": 8167,
+    "pushed_at": "2026-12-02T02:36:23Z",
+    "description": "LMDeploy is a toolkit for compressing, deploying, and serving LLMs.",
+    "checked_at": "2026-12-02",
+    "category": "生产框架",
+    "level": "进阶",
+    "learn": "模型压缩、部署与服务对比。"
+  },
+  {
+    "repo": "ggml-org/llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "stars": 136960,
+    "pushed_at": "2026-12-02T03:37:16Z",
+    "description": "LLM inference in C/C++",
+    "checked_at": "2026-12-02",
+    "category": "生产框架",
+    "level": "入门进阶",
+    "learn": "C/C++ 推理、量化和本地部署。"
+  },
+  {
+    "repo": "flashinfer-ai/flashinfer",
+    "url": "https://github.com/flashinfer-ai/flashinfer",
+    "stars": 7049,
+    "pushed_at": "2026-12-02T03:17:37Z",
+    "description": "FlashInfer: Kernel Library for LLM Serving",
+    "checked_at": "2026-12-02",
+    "category": "底层组件",
+    "level": "高级",
+    "learn": "从推理框架向注意力等 GPU kernel 下钻。"
+  },
+  {
+    "repo": "kvcache-ai/Mooncake",
+    "url": "https://github.com/kvcache-ai/Mooncake",
+    "stars": 7175,
+    "pushed_at": "2026-12-02T03:26:07Z",
+    "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
+    "checked_at": "2026-12-02",
+    "category": "分布式组件",
+    "level": "高级",
+    "learn": "KV 传输、缓存与 PD 分离。"
+  },
+  {
+    "repo": "xlite-dev/Awesome-LLM-Inference",
+    "url": "https://github.com/xlite-dev/Awesome-LLM-Inference",
+    "stars": 5569,
+    "pushed_at": "2026-11-24T05:25:33Z",
+    "description": "📚A curated list of Awesome LLM/VLM Inference Papers with Codes: Flash-Attention, Paged-Attention, WINT8/4, Parallelism, etc.🎉",
+    "checked_at": "2026-12-02",
+    "category": "论文索引",
+    "level": "进阶",
+    "learn": "按注意力、量化、并行方向追论文与代码。"
+  },
+  {
+    "repo": "Zchary1106/agent-interview-hub",
+    "url": "https://github.com/Zchary1106/agent-interview-hub",
+    "stars": 1037,
+    "pushed_at": "2026-10-23T14:04:30Z",
+    "description": "AI Agent 工程师面试资料库 - 国内大厂面经、岗位要求、高频面试题",
+    "checked_at": "2026-12-02",
+    "category": "面试学习库",
+    "level": "入门进阶",
+    "learn": "作为线索入口，面经真实性仍需回查原始来源。"
+  }
+]
