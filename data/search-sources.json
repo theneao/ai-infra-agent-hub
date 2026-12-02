@@ -1,0 +1,99 @@
+[
+  {
+    "platform": "牛客",
+    "domains": [
+      "nowcoder.com"
+    ],
+    "enabled": true,
+    "scope": "原帖优先"
+  },
+  {
+    "platform": "小红书",
+    "domains": [
+      "xiaohongshu.com",
+      "xhslink.com"
+    ],
+    "enabled": true,
+    "scope": "公开笔记、图文面经；本轮尚无可核验原帖"
+  },
+  {
+    "platform": "脉脉",
+    "domains": [
+      "maimai.cn"
+    ],
+    "enabled": true,
+    "scope": "公开职言与面经"
+  },
+  {
+    "platform": "知乎",
+    "domains": [
+      "zhihu.com"
+    ],
+    "enabled": true,
+    "scope": "问答、专栏与经验贴"
+  },
+  {
+    "platform": "B站",
+    "domains": [
+      "bilibili.com"
+    ],
+    "enabled": true,
+    "scope": "视频面经与公开字幕；注明时间点"
+  },
+  {
+    "platform": "微信公众号",
+    "domains": [
+      "mp.weixin.qq.com"
+    ],
+    "enabled": true,
+    "scope": "原作者文章与面经汇总"
+  },
+  {
+    "platform": "掘金",
+    "domains": [
+      "juejin.cn"
+    ],
+    "enabled": true,
+    "scope": "技术面经与实战复盘"
+  },
+  {
+    "platform": "CSDN",
+    "domains": [
+      "blog.csdn.net"
+    ],
+    "enabled": true,
+    "scope": "原作者博客；筛除营销和复制稿"
+  },
+  {
+    "platform": "一亩三分地",
+    "domains": [
+      "1point3acres.com"
+    ],
+    "enabled": true,
+    "scope": "海外 SDET / ML Systems 面经，公开范围"
+  },
+  {
+    "platform": "LeetCode Discuss",
+    "domains": [
+      "leetcode.com"
+    ],
+    "enabled": true,
+    "scope": "海外公开面经"
+  },
+  {
+    "platform": "Reddit",
+    "domains": [
+      "reddit.com"
+    ],
+    "enabled": true,
+    "scope": "公开面经与经验分享"
+  },
+  {
+    "platform": "GitHub及个人博客",
+    "domains": [
+      "github.com"
+    ],
+    "enabled": true,
+    "scope": "系统学习库与原作者复盘"
+  }
+]

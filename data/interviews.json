@@ -17,7 +17,12 @@
       "KV Cache",
       "前缀缓存"
     ],
-    "summary": "围绕推理性能与缓存机制展开，也涉及 Agent 模块设计。"
+    "summary": "围绕推理性能与缓存机制展开，也涉及 Agent 模块设计。",
+    "role": "development",
+    "platform": "牛客",
+    "role_title": "开发（按原帖标题）",
+    "role_evidence": "原帖标题",
+    "relevance": "direct"
   },
   {
     "id": "seed-002",
@@ -37,7 +42,12 @@
       "All-Reduce",
       "张量并行"
     ],
-    "summary": "侧重 Python 运行时、通信与张量布局基础。"
+    "summary": "侧重 Python 运行时、通信与张量布局基础。",
+    "role": "development",
+    "platform": "牛客",
+    "role_title": "开发（按原帖标题）",
+    "role_evidence": "原帖标题",
+    "relevance": "direct"
   },
   {
     "id": "seed-003",
@@ -57,7 +67,12 @@
       "工具调用",
       "容错"
     ],
-    "summary": "汇总不同场次，覆盖检索、记忆、工具可靠性和效果评估。"
+    "summary": "汇总不同场次，覆盖检索、记忆、工具可靠性和效果评估。",
+    "role": "development",
+    "platform": "牛客",
+    "role_title": "开发（按原帖标题）",
+    "role_evidence": "原帖标题",
+    "relevance": "direct"
   },
   {
     "id": "seed-004",
@@ -77,6 +92,136 @@
       "Sandbox",
       "MySQL"
     ],
-    "summary": "将 Agent 运行机制与后端基础串联，适合 Infra 与 Agent 交叉方向。"
+    "summary": "将 Agent 运行机制与后端基础串联，适合 Infra 与 Agent 交叉方向。",
+    "role": "development",
+    "platform": "牛客",
+    "role_title": "开发（按原帖标题）",
+    "role_evidence": "原帖标题",
+    "relevance": "direct"
+  },
+  {
+    "id": "sdet-20261202-001",
+    "track": "infra",
+    "company": "蔚来",
+    "title": "2026年11月11日-蔚来AI Infra测试工程师一面",
+    "url": "https://www.nowcoder.com/feed/main/detail/f6699e9cec7f495597b68d82e6f1a0ea",
+    "published_at": null,
+    "interview_date": "2026-11-11",
+    "discovered_at": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖；经历真实性未独立证实；原帖标题为测试工程师，不额外推断其编码职责；面试日期依原帖，聚合站日期不同。",
+    "tags": [
+      "跨硬件一致性",
+      "NPU",
+      "张量形状",
+      "问题定位"
+    ],
+    "summary": "围绕模型输入、跨 CPU/NPU 输出差异及故障复现定位展开。",
+    "role": "sdet",
+    "role_title": "AI Infra测试工程师",
+    "role_evidence": "原帖标题及正文",
+    "relevance": "direct",
+    "platform": "牛客"
+  },
+  {
+    "id": "sdet-20261202-002",
+    "track": "agent",
+    "company": "字节跳动",
+    "title": "字节agent测评一面（data）",
+    "url": "https://www.nowcoder.com/feed/main/detail/c591854483f64b269d471ef7da1a7130",
+    "published_at": null,
+    "interview_date": null,
+    "discovered_at": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖；经历真实性未独立证实；原帖只展示月日；不沿用聚合站推断的年份。",
+    "tags": [
+      "Agent评测",
+      "Skill路由",
+      "测试集",
+      "RAG"
+    ],
+    "summary": "关注 Agent 及技能路由的测试集设计，并考查检索链路和基础知识。",
+    "role": "evaluation",
+    "role_title": "Agent测评",
+    "role_evidence": "原帖标题及正文",
+    "relevance": "direct",
+    "platform": "牛客"
+  },
+  {
+    "id": "sdet-20261202-003",
+    "track": "agent",
+    "company": "字节跳动",
+    "title": "0825字节秋招一面agent评测——数据中台",
+    "url": "https://www.nowcoder.com/feed/main/detail/698fca814c1a486d951a4dd447087f30",
+    "published_at": null,
+    "interview_date": null,
+    "discovered_at": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖；经历真实性未独立证实；原帖标题为评测，作者资料显示测试开发；正式岗位名称未明确，不能仅据作者资料定岗。",
+    "tags": [
+      "接口自动化",
+      "AI生成测试",
+      "回归测试",
+      "UI自动化"
+    ],
+    "summary": "追问 AI 生成用例与接口信息的衔接、存量系统回归及自动化框架。",
+    "role": "evaluation",
+    "role_title": "Agent评测（数据中台）",
+    "role_evidence": "原帖标题及正文",
+    "relevance": "direct",
+    "platform": "牛客"
+  },
+  {
+    "id": "sdet-20261202-004",
+    "track": "agent",
+    "company": "字节跳动",
+    "title": "字节大模型测开一面",
+    "url": "https://www.nowcoder.com/discuss/850015181076738048",
+    "published_at": null,
+    "interview_date": null,
+    "discovered_at": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖；经历真实性未独立证实；面试日期及年份未确认。",
+    "tags": [
+      "多Agent评测",
+      "ReAct",
+      "MCP",
+      "RAG"
+    ],
+    "summary": "考查智能体机制，以及复杂多模块 Agent 的评估设计。",
+    "role": "sdet",
+    "role_title": "大模型测开",
+    "role_evidence": "原帖标题及正文",
+    "relevance": "direct",
+    "platform": "牛客"
+  },
+  {
+    "id": "sdet-20261202-005",
+    "track": "agent",
+    "company": "百度",
+    "title": "百度测开一面面经",
+    "url": "https://api-cdn.nowcoder.com/discuss/929387103169806336",
+    "published_at": null,
+    "interview_date": null,
+    "discovered_at": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖；经历真实性未独立证实；原帖未声明 Agent 专岗，标记相关参考；页面日期仅有月日。",
+    "tags": [
+      "Agent评测",
+      "缺陷定位",
+      "用例设计",
+      "网络基础"
+    ],
+    "summary": "通用测开面试涉及大模型与 Agent 评测项目，也考查缺陷经历与测试设计。",
+    "role": "sdet",
+    "role_title": "测试开发",
+    "role_evidence": "原帖标题及正文",
+    "relevance": "related",
+    "platform": "牛客"
   }
 ]

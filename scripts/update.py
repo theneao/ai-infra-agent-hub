@@ -21,14 +21,24 @@ def clean_url(url):
     return urlunsplit((u.scheme, u.netloc.lower(), u.path.rstrip('/'), '', ''))
 def cell(value):
     return str(value or '未确认').replace('|', '\\|').replace('\n', ' ')
+def role_group(item):
+    return 'development' if item['role'] == 'development' else ('quality' if item['role'] in ('sdet', 'evaluation') else 'unknown')
+
+def group_title(track, role):
+    return ('AI Infra' if track == 'infra' else 'Agent') + {'development': ' 开发', 'quality': ' 测开 / 测试 / 测评', 'unknown': ' 岗位未确认'}[role]
+
 def validate(resources, interviews):
     seen = set()
     for item in interviews:
-        for field in ('id','track','company','title','url','discovered_at','source_type','verification','summary','tags'):
+        for field in ('id','track','company','title','url','discovered_at','source_type','verification','summary','tags','role','role_title','role_evidence','platform','relevance'):
             if not item.get(field):
                 raise ValueError(f'Missing {field}: {item}')
         if item['track'] not in ('infra','agent'):
             raise ValueError('Unknown interview track')
+        if item['role'] not in ('development', 'sdet', 'evaluation', 'unknown'):
+            raise ValueError('Unknown interview role')
+        if item['relevance'] not in ('direct', 'related'):
+            raise ValueError('Unknown interview relevance')
         url = clean_url(item['url']).replace('https://api-cdn.nowcoder.com/', 'https://www.nowcoder.com/')
         if url in seen:
             raise ValueError(f'Duplicate source URL: {url}')
@@ -58,9 +68,9 @@ def refresh(resources):
 def render(resources, interviews):
     header = '''# AI Infra & Agent Learning Hub
 
-LLM 推理框架学习资料与大厂 AI Infra / Agent 面经索引。源码、课程、面经分开收录，保留来源和核验状态。
+LLM 推理框架学习资料与大厂 AI Infra / Agent 面经索引。覆盖开发、测试开发及测评岗位，保留原帖岗位、平台与核验状态。
 
-[学习路线](docs/learning-path.md) · [收录规则](docs/update-policy.md) · [面经月报](interviews/README.md) · [原始数据](data/)
+[学习路线](docs/learning-path.md) · [收录规则](docs/update-policy.md) · [面经月报](interviews/README.md) · [来源与检索](docs/search-sources.md) · [原始数据](data/)
 
 ## 推理框架学习资料
 
@@ -73,22 +83,34 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
             header += f"| [{x['repo']}]({x['url']}) | {x['stars']:,} | {x['checked_at']} | {cell(x['learn'])} |\n"
         header += '\n'
     header += '## 最近发现的面经\n\n按收录发现时间排序；旧文章新收录不代表近期面试。日期未知明确留空。\n\n'
-    header += table(sorted(interviews, key=lambda x:(x['discovered_at'],x['id']), reverse=True)[:12])
+    for track in ('infra', 'agent'):
+        for role in ('development', 'quality', 'unknown'):
+            items = [x for x in interviews if x['track'] == track and role_group(x) == role]
+            if role == 'unknown' and not items:
+                continue
+            header += '### ' + group_title(track, role) + '\n\n'
+            header += table(sorted(items, key=lambda x:(x['discovered_at'],x['id']), reverse=True)[:6])
     header += '\n## 更新方式\n\nGitHub Actions 刷新项目热度；联网搜索任务收集面经并回查来源。按月归档，同月持续更新。详见[更新规则](docs/update-policy.md)。\n'
     write('README.md', header)
     months = sorted({x['discovered_at'][:7] for x in interviews}, reverse=True)
     write('interviews/README.md', '# 面经月报索引\n\n按发现月份归档，非面试发生月份。\n\n' + ''.join(f'- [{m}]({m}.md)\n' for m in months))
     for month in months:
         text = f'# {month} AI Infra / Agent 面经\n\n历史补录以实际面试日期为准；真实性为作者自述，核验只确认页面内容。\n\n'
-        for track in ('infra','agent'):
-            text += '## '+('AI Infra' if track=='infra' else 'Agent')+'\n\n'
-            text += table([x for x in interviews if x['track']==track and x['discovered_at'].startswith(month)])
+        for track in ('infra', 'agent'):
+            for role in ('development', 'quality', 'unknown'):
+                items = [x for x in interviews if x['track'] == track and role_group(x) == role and x['discovered_at'].startswith(month)]
+                if role == 'unknown' and not items:
+                    continue
+                text += '## ' + group_title(track, role) + '\n\n'
+                text += table(items)
         write(f'interviews/{month}.md',text)
 
 def table(items):
-    text='| 公司 | 来源 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |\n| --- | --- | --- | --- | --- | --- |\n'
+    if not items:
+        return '本分类尚无已收录来源。\n\n'
+    text='| 公司 | 岗位 / 平台 | 来源 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |\n| --- | --- | --- | --- | --- | --- | --- |\n'
     for x in items:
-        text+=f"| {cell(x['company'])} | [{cell(x['title'])}]({x['url']}) | {cell(x.get('interview_date'))} | {x['discovered_at']} | {cell(x['source_type'])}；{cell(x['verification'])} | {cell(x['summary'])} 标签：{cell('、'.join(x['tags']))} |\n"
+        text+=f"| {cell(x['company'])} | {cell(x['role_title'])} / {cell(x['platform'])}（{'相关参考' if x['relevance'] == 'related' else '直接相关'}） | [{cell(x['title'])}]({x['url']}) | {cell(x.get('interview_date'))} | {x['discovered_at']} | {cell(x['source_type'])}；{cell(x['verification'])} | {cell(x['summary'])} 标签：{cell('、'.join(x['tags']))} |\n"
     return text+'\n'
 
 if __name__ == '__main__':

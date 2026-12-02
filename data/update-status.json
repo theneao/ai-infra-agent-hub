@@ -1,8 +1,8 @@
 {
   "checked_at": "2026-12-02",
-  "added": 4,
+  "added": 5,
   "failed_sources": [],
-  "notes": "首批种子已收录；每日面经搜索已启用，首次计划 2026-12-03 上午约 08:00（北京时间）；GitHub Actions 首次刷新运行成功。",
+  "notes": "新增5条测试/测开/测评相关原帖：AI Infra测试1条，Agent相关4条；拓展12类搜索来源。旧文按历史补录，日期未知留空。",
   "daily_search": {
     "enabled": true,
     "timezone": "Asia/Shanghai",
@@ -13,5 +13,18 @@
     "enabled": true,
     "cron_utc": "17 1 * * *",
     "first_run": "success"
-  }
+  },
+  "total_interview_sources": 9,
+  "search_observations": [
+    {
+      "platform": "小红书",
+      "status": "no_verified_original",
+      "detail": "已尝试站点限定搜索，尚未获得可核验原帖；公司名为小红书的牛客帖子不算小红书平台来源。"
+    },
+    {
+      "platform": "脉脉/知乎/B站",
+      "status": "no_verified_original",
+      "detail": "本轮搜索未收录可核验的匹配原帖；仍作为后续来源。"
+    }
+  ]
 }
