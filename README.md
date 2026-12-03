@@ -12,48 +12,48 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | 16,677 | 2026-12-02 | 读请求生命周期、调度与 KV 管理；实现一个最小实验。 |
-| [sgl-project/mini-sglang](https://github.com/sgl-project/mini-sglang) | 5,697 | 2026-12-02 | 结合 SGLang 理解简化服务引擎；与生产实现对照。 |
+| [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | 16,685 | 2026-12-03 | 读请求生命周期、调度与 KV 管理；实现一个最小实验。 |
+| [sgl-project/mini-sglang](https://github.com/sgl-project/mini-sglang) | 5,701 | 2026-12-03 | 结合 SGLang 理解简化服务引擎；与生产实现对照。 |
 
 ### 系统课程
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | 2,428 | 2026-12-02 | 按中英双语课程从推理概念走到源码和贡献。 |
+| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | 2,436 | 2026-12-03 | 按中英双语课程从推理概念走到源码和贡献。 |
 
 ### 生产框架
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,008 | 2026-12-02 | C/C++ 推理、量化和本地部署。 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,034 | 2026-12-02 | 请求调度、分页 KV、前缀缓存、分布式执行。 |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,295 | 2026-12-02 | 前缀复用、调度与多模态推理。 |
-| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | 15,179 | 2026-12-02 | GPU 推理优化、量化与部署。 |
-| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | 8,167 | 2026-12-02 | 模型压缩、部署与服务对比。 |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,061 | 2026-12-03 | C/C++ 推理、量化和本地部署。 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,068 | 2026-12-03 | 请求调度、分页 KV、前缀缓存、分布式执行。 |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,313 | 2026-12-03 | 前缀复用、调度与多模态推理。 |
+| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | 15,185 | 2026-12-03 | GPU 推理优化、量化与部署。 |
+| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | 8,166 | 2026-12-03 | 模型压缩、部署与服务对比。 |
 
 ### 底层组件
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [flashinfer-ai/flashinfer](https://github.com/flashinfer-ai/flashinfer) | 7,051 | 2026-12-02 | 从推理框架向注意力等 GPU kernel 下钻。 |
+| [flashinfer-ai/flashinfer](https://github.com/flashinfer-ai/flashinfer) | 7,053 | 2026-12-03 | 从推理框架向注意力等 GPU kernel 下钻。 |
 
 ### 分布式组件
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | 7,183 | 2026-12-02 | KV 传输、缓存与 PD 分离。 |
+| [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | 7,185 | 2026-12-03 | KV 传输、缓存与 PD 分离。 |
 
 ### 论文索引
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [xlite-dev/Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) | 5,569 | 2026-12-02 | 按注意力、量化、并行方向追论文与代码。 |
+| [xlite-dev/Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) | 5,571 | 2026-12-03 | 按注意力、量化、并行方向追论文与代码。 |
 
 ### 面试学习库
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [Zchary1106/agent-interview-hub](https://github.com/Zchary1106/agent-interview-hub) | 1,042 | 2026-12-02 | 作为线索入口，面经真实性仍需回查原始来源。 |
+| [Zchary1106/agent-interview-hub](https://github.com/Zchary1106/agent-interview-hub) | 1,047 | 2026-12-03 | 作为线索入口，面经真实性仍需回查原始来源。 |
 
 ## 最近发现的面经
 
