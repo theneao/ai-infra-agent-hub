@@ -25,8 +25,21 @@ def cell(value):
 def role_group(item):
     return 'development' if item['role'] == 'development' else ('quality' if item['role'] in ('sdet', 'evaluation') else 'unknown')
 
+def direction_defs():
+    return {d['id']: d for d in read('data/directions.json')}
+
+def tracks():
+    return tuple(direction_defs())
+
+def has_direction(item, direction):
+    return direction in item['directions']
+
+def direction_label(item):
+    defs=direction_defs()
+    return '、'.join(defs[d]['title'] for d in item['directions'])
+
 def group_title(track, role):
-    return ('AI Infra' if track == 'infra' else 'Agent') + {'development': ' 开发', 'quality': ' 测开 / 测试 / 测评', 'unknown': ' 岗位未确认'}[role]
+    return direction_defs()[track]['title'] + {'development': ' 开发', 'quality': ' 测开 / 测试 / 测评', 'unknown': ' 岗位未确认'}[role]
 
 def validate(resources, interviews):
     seen = set()
@@ -34,8 +47,15 @@ def validate(resources, interviews):
         for field in ('id','track','company','title','url','discovered_at','source_type','verification','summary','tags','role','role_title','role_evidence','platform','relevance','original_website'):
             if not item.get(field):
                 raise ValueError(f'Missing {field}: {item}')
-        if item['track'] not in ('infra','agent'):
+        if item['track'] not in tracks():
             raise ValueError('Unknown interview track')
+        dirs = item.get('directions')
+        if not isinstance(dirs, list) or not dirs or len(dirs) != len(set(dirs)) or set(dirs) - set(tracks()):
+            raise ValueError('Invalid content directions')
+        if item['track'] not in dirs or ('unknown' in dirs and len(dirs) != 1):
+            raise ValueError('Invalid primary or unknown direction')
+        if any(not item.get('direction_evidence', {}).get(d) for d in dirs):
+            raise ValueError('Missing direction evidence')
         if item['role'] not in ('development', 'sdet', 'evaluation', 'unknown'):
             raise ValueError('Unknown interview role')
         if item['relevance'] not in ('direct', 'related'):
@@ -76,9 +96,9 @@ def refresh(resources):
 def render(resources, interviews):
     header = '''# AI Infra & Agent Learning Hub
 
-LLM 推理框架学习资料与大厂 AI Infra / Agent 面经索引。覆盖开发、测试开发及测评岗位，保留原帖岗位、平台与核验状态。
+AI相关开发、测试、测开与评测面经，先宽搜，再依正文归类：Infra、Agent、AI平台、应用/RAG、模型训练及评测。原岗位名称与内容方向独立，多方向可交叉；来源总数去重。
 
-[学习路线](docs/learning-path.md) · [收录规则](docs/update-policy.md) · [面经月报](interviews/README.md) · [公司分类](companies/README.md) · [总热门问题](docs/hot-questions.md) · [六月至今索引](docs/history-index.md) · [来源与检索](docs/search-sources.md) · [原始数据](data/)
+[方向分类](docs/direction-index.md) · [学习路线](docs/learning-path.md) · [收录规则](docs/update-policy.md) · [面经月报](interviews/README.md) · [公司分类](companies/README.md) · [总热门问题](docs/hot-questions.md) · [六月至今索引](docs/history-index.md) · [来源与检索](docs/search-sources.md) · [原始数据](data/)
 
 ## 推理框架学习资料
 
@@ -91,10 +111,10 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
             header += f"| [{x['repo']}]({x['url']}) | {x['stars']:,} | {x['checked_at']} | {cell(x['learn'])} |\n"
         header += '\n'
     header += '## 最近发现的面经\n\n按收录发现时间排序；旧文章新收录不代表近期面试。日期未知明确留空。\n\n'
-    for track in ('infra', 'agent'):
+    for track in tracks():
         for role in ('development', 'quality', 'unknown'):
-            items = [x for x in interviews if x['track'] == track and role_group(x) == role]
-            if role == 'unknown' and not items:
+            items = [x for x in interviews if has_direction(x, track) and role_group(x) == role]
+            if not items:
                 continue
             header += '### ' + group_title(track, role) + '\n\n'
             header += table(sorted(items, key=lambda x:(x['discovered_at'],x['id']), reverse=True)[:6])
@@ -105,11 +125,11 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
     months = sorted({x['discovered_at'][:7] for x in interviews}, reverse=True)
     write('interviews/README.md', '# 面经月报索引\n\n按发现月份归档，非面试发生月份。\n\n' + ''.join(f'- [{m}]({m}.md)\n' for m in months))
     for month in months:
-        text = f'# {month} AI Infra / Agent 面经\n\n历史补录以实际面试日期为准；真实性为作者自述，核验只确认页面内容。\n\n'
-        for track in ('infra', 'agent'):
+        text = f'# {month} AI 开发 / 测试面经\n\n历史补录以实际面试日期为准；真实性为作者自述，核验只确认页面内容。\n\n'
+        for track in tracks():
             for role in ('development', 'quality', 'unknown'):
-                items = [x for x in interviews if x['track'] == track and role_group(x) == role and x['discovered_at'].startswith(month)]
-                if role == 'unknown' and not items:
+                items = [x for x in interviews if has_direction(x, track) and role_group(x) == role and x['discovered_at'].startswith(month)]
+                if not items:
                     continue
                 text += '## ' + group_title(track, role) + '\n\n'
                 text += table(items)
@@ -121,10 +141,10 @@ def original_link(x):
 def table(items):
     if not items:
         return '本分类尚无已收录来源。\n\n'
-    text='| 公司 | 岗位 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n'
+    text='| 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n'
     for x in items:
         evidence = f"；[核验页]({x['evidence_url']})" if x.get('evidence_url') else ''
-        text+=f"| {cell(x['company'])} | {cell(x['role_title'])}（{'相关参考' if x['relevance'] == 'related' else '直接相关'}） | {cell(x['title'])} | {original_link(x)} | {cell(x['original_website'])} | {cell(x.get('interview_date'))} | {x['discovered_at']} | {cell(x['source_type'])}；{cell(x['verification'])}{evidence} | {cell(x['summary'])} |\n"
+        text+=f"| {cell(x['company'])} | {cell(x['role_title'])}（{'相关参考' if x['relevance'] == 'related' else '直接相关'}） | {cell(direction_label(x))}；{cell('；'.join(dict.fromkeys(x['direction_evidence'].values())))} | {cell(x['title'])} | {original_link(x)} | {cell(x['original_website'])} | {cell(x.get('interview_date'))} | {x['discovered_at']} | {cell(x['source_type'])}；{cell(x['verification'])}{evidence} | {cell(x['summary'])} |\n"
     return text+'\n'
 
 def eligible(items):
@@ -159,17 +179,17 @@ def hot_table(items, topics, limit=None):
         out+=f"| {t['title']} | {len(hits)} | {first} | {len(hits)-first} | {previews} | {t['question']} |\n"
     return out+'\n'
 
-METHOD = """统计窗口：2026-06-01起，截至回补状态文件记载日期。按已读来源的人工主题标注计算，每来源每主题最多1次，显式转载剔除；仅摘要、日期不明、窗口外不进榜。二次报道日期入窗的来源单独标明，不能据此认定原帖年份。未证实的潜在转载仍可能重叠。榜单是本站样本的来源篇数，含亲历自述与其他/整理稿，不是独立面试场次或全网概率；公开预览列是前两类的子集，不能相加。只有至少2篇才称重复/热门主题。问题与复习建议为编辑归纳，不是逐字真题或公司标准答案。
+METHOD = """方向按正文可多选，单篇可出现在多个方向页，方向分组数量不能相加当总来源数。原岗位名称与内容方向独立，分类依据随来源展示。统计窗口：2026-06-01起，截至回补状态文件记载日期。按已读来源的人工主题标注计算，每来源每主题最多1次，显式转载剔除；仅摘要、日期不明、窗口外不进榜。二次报道日期入窗的来源单独标明，不能据此认定原帖年份。未证实的潜在转载仍可能重叠。榜单是本站样本的来源篇数，含亲历自述与其他/整理稿，不是独立面试场次或全网概率；公开预览列是前两类的子集，不能相加。只有至少2篇才称重复/热门主题。问题与复习建议为编辑归纳，不是逐字真题或公司标准答案。
 
 """
 
 def render_reports(interviews):
     topics=read('data/topics.json');items=eligible(interviews)
     text='# 总热门问题\n\n'+METHOD+f'全库 {len(interviews)} 条，窗口内可用于主题统计 {len(items)} 条。\n\n'+hot_table(items,topics)
-    for track in ('infra','agent'):
+    for track in tracks():
         for role in ('development','quality','unknown'):
-            group=[x for x in items if x['track']==track and role_group(x)==role]
-            if role=='unknown' and not group:continue
+            group=[x for x in items if has_direction(x, track) and role_group(x)==role]
+            if not group:continue
             text+='## '+group_title(track,role)+'\n\n'+hot_table(group,topics)
     stats=[]
     for t,hits in topic_rows(items,topics):
@@ -191,9 +211,9 @@ def render_reports(interviews):
         filename=company.replace('/','-')+'.md'
         index+=f'| [{company}]({filename}) | {len(all_company)} | {len(window)} |\n'
         body='# '+company+'：面经与热门问题\n\n'+METHOD+'## 公司热门问题\n\n'+hot_table(window,topics)
-        for track in ('infra','agent'):
+        for track in tracks():
             for role in ('development','quality','unknown'):
-                g=[x for x in all_company if x['track']==track and role_group(x)==role]
+                g=[x for x in all_company if has_direction(x, track) and role_group(x)==role]
                 if g:body+='## '+group_title(track,role)+'\n\n'+table(g)
         body+='## 热门主题对应来源\n\n'
         for t,hits in topic_rows(window,topics):
@@ -201,6 +221,11 @@ def render_reports(interviews):
             body+='### '+t['title']+'\n\n'+t['question']+'\n\n'+t['study_notes']+'\n\n'+table(hits)
         write('companies/'+filename,body)
     write('companies/README.md',index)
+    direction_index = '# 按内容方向分类\n\n按正文证据归类，允许多选；不根据岗位标题自动推定，待细分不是Agent兜底类。方向篇数可能交叉，总数仍按来源去重。\n\n'
+    for d, definition in direction_defs().items():
+        group = [x for x in interviews if has_direction(x, d)]
+        direction_index += '## ' + definition['title'] + f'（{len(group)}篇）\n\n' + definition['scope'] + '\n\n' + table(group)
+    write('docs/direction-index.md', direction_index)
     history='# 2026年六月至今：历史月份索引\n\n'
     history+='这份索引按coverage_date归类，发现月月报仍保留。面试日期优先，其次原帖日期，再次明确标注的二次报道日期；后者原帖年份可能未核验。原帖日期未知不伪造。\n\n'
     end=read('data/backfill-status.json')['window_end']

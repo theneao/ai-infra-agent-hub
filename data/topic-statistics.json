@@ -1,7 +1,7 @@
 [
   {
     "topic_id": "evaluation",
-    "source_count": 10,
+    "source_count": 12,
     "source_ids": [
       "seed-003",
       "sdet-20261202-002",
@@ -12,7 +12,9 @@
       "backfill-20261202-006",
       "backfill-20261202-007",
       "backfill-20261202-013",
-      "backfill-20261202-015"
+      "backfill-20261202-015",
+      "broad-20261203-001",
+      "broad-20261203-002"
     ]
   },
   {
@@ -48,7 +50,7 @@
   },
   {
     "topic_id": "loop",
-    "source_count": 7,
+    "source_count": 8,
     "source_ids": [
       "seed-004",
       "backfill-20261202-004",
@@ -56,12 +58,13 @@
       "backfill-20261202-007",
       "backfill-20261202-011",
       "backfill-20261202-012",
-      "backfill-20261202-013"
+      "backfill-20261202-013",
+      "broad-20261203-002"
     ]
   },
   {
     "topic_id": "systems",
-    "source_count": 7,
+    "source_count": 8,
     "source_ids": [
       "seed-004",
       "sdet-20261202-002",
@@ -69,7 +72,31 @@
       "sdet-20261202-005",
       "backfill-20261202-001",
       "backfill-20261202-002",
-      "backfill-20261202-011"
+      "backfill-20261202-011",
+      "broad-20261203-003"
+    ]
+  },
+  {
+    "topic_id": "test_automation",
+    "source_count": 6,
+    "source_ids": [
+      "sdet-20261202-003",
+      "backfill-20261202-002",
+      "backfill-20261202-008",
+      "backfill-20261202-011",
+      "broad-20261203-001",
+      "broad-20261203-002"
+    ]
+  },
+  {
+    "topic_id": "reliability",
+    "source_count": 5,
+    "source_ids": [
+      "seed-003",
+      "backfill-20261202-008",
+      "backfill-20261202-011",
+      "backfill-20261202-012",
+      "broad-20261203-001"
     ]
   },
   {
@@ -80,26 +107,6 @@
       "sdet-20261202-002",
       "backfill-20261202-004",
       "backfill-20261202-006"
-    ]
-  },
-  {
-    "topic_id": "reliability",
-    "source_count": 4,
-    "source_ids": [
-      "seed-003",
-      "backfill-20261202-008",
-      "backfill-20261202-011",
-      "backfill-20261202-012"
-    ]
-  },
-  {
-    "topic_id": "test_automation",
-    "source_count": 4,
-    "source_ids": [
-      "sdet-20261202-003",
-      "backfill-20261202-002",
-      "backfill-20261202-008",
-      "backfill-20261202-011"
     ]
   },
   {
@@ -121,6 +128,15 @@
     ]
   },
   {
+    "topic_id": "performance",
+    "source_count": 3,
+    "source_ids": [
+      "backfill-20261202-005",
+      "backfill-20261202-010",
+      "broad-20261203-001"
+    ]
+  },
+  {
     "topic_id": "correctness",
     "source_count": 2,
     "source_ids": [
@@ -133,14 +149,6 @@
     "source_count": 2,
     "source_ids": [
       "backfill-20261202-009",
-      "backfill-20261202-010"
-    ]
-  },
-  {
-    "topic_id": "performance",
-    "source_count": 2,
-    "source_ids": [
-      "backfill-20261202-005",
       "backfill-20261202-010"
     ]
   }

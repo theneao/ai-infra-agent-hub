@@ -1,7 +1,7 @@
 # 收录与更新规则
 
 1. 学习资料：先官方项目、系统课程、简化实现，再社区笔记。热门默认 star ≥ 1000；小众优质内容允许作为精选补充并说明理由。生产框架和教学实现分组，不把 star 当质量结论。
-2. 搜索范围：vLLM、SGLang、TensorRT-LLM、LMDeploy、llama.cpp、KV Cache、PD 分离、Ascend/NPU、profiling；面经涵盖 AI Infra、推理、Agent、Agent Runtime、RAG、MCP。
+2. 搜索范围：vLLM、SGLang、TensorRT-LLM、LMDeploy、llama.cpp、KV Cache、PD 分离、Ascend/NPU、profiling；面经采集入口为全部AI相关开发、测试、测开、评测；无需标题含Infra或Agent，按正文二次分类。
 3. 公司：字节、阿里、腾讯、美团、百度、快手、京东、华为、NVIDIA；可补充有明确公司与岗位的模型公司。
 4. 先搜近30天，缺少有效新增时扩展近90天；历史优质资料单独标注。发现日期不等于发布日期。原帖没有年份或日期就留空，不从抓取时间推断。
 5. 原帖可读才标「已读取原帖」；只有搜索摘要就标「仅摘要待核验」；整理贴标「二次汇总」。作者自述不代表经历已被独立证实。付费、登录限制不绕过。
@@ -18,11 +18,11 @@
 
 ## 开发、测开与测评岗位
 
-每条面经的 `track` 为 infra 或 agent，`role` 为 development（开发）、sdet（测试/测试开发）、evaluation（测评/评测）或 unknown（岗位未确认）。`role_title` 保留原帖岗位名称，`role_evidence` 说明依据，`relevance` 为 direct 或 related。
+每条面经的 `track` 为主要内容方向，取值见 `data/directions.json`；`directions` 为正文支持的全部方向，`direction_evidence` 逐方向给出依据。`role` 为 development（开发）、sdet（测试/测试开发）、evaluation（测评/评测）或 unknown（岗位未确认）。`role_title` 保留原帖岗位名称，`role_evidence` 说明依据，`relevance` 为 direct 或 related。
 
-首页、月报分别展示 AI Infra 开发、AI Infra 测开/测试/测评、Agent 开发、Agent 测开/测试/测评。通用测开但只在项目里涉及 Agent 的资料标为 related，不当作 Agent 专岗。评测、质量算法岗位与测开可能交叉，保留原称，不凭考点或作者当前工作推定正式岗位。
+首页、月报、公司页和热门分榜按内容方向×岗位类型生成，支持Infra、Agent、AI平台/MLOps、应用/RAG、模型训练/算法、评测/数据质量、其他AI工程、待细分。通用测开但只在项目里涉及 Agent 的资料标为 related，不当作 Agent 专岗。评测、质量算法岗位与测开可能交叉，保留原称，不凭考点或作者当前工作推定正式岗位。
 
-每轮必须检索四个方向；对无新增方向报告有效新增为 0，避免开发面经掩盖测开。AI Infra 测开关键词包括框架集成、推理服务、精度、性能、稳定性、分布式、GPU/NPU、SDET；Agent 测开包括端到端任务、轨迹、工具调用、评测集、LLM-as-judge、故障定位、回归及安全。
+每轮先宽搜AI开发和测试岗位，再以细分词补充覆盖；没有新增的方向如实报告，避免开发资料掩盖测开。AI Infra 测开关键词包括框架集成、推理服务、精度、性能、稳定性、分布式、GPU/NPU、SDET；Agent 测开包括端到端任务、轨迹、工具调用、评测集、LLM-as-judge、故障定位、回归及安全。
 
 ## 社交平台来源
 
@@ -45,3 +45,13 @@
 ## 公司分类与来源列
 
 每家公司单独生成 `companies/公司名.md`，包含面经和该公司的热门问题；总榜为 `docs/hot-questions.md`。公司按 `company_key` 归并，同一公司不同部门保留岗位信息，来源网站与招聘公司不混淆。所有来源表必须含独立的「原帖地址」「来源网站」列；`original_url` 不明则留空并显示未找到原帖，另用 `evidence_url` 标明二次核验页面。每轮同步更新公司榜、总榜、历史月份索引及 `data/backfill-status.json` 的窗口结束日期。
+
+## 宽搜后细分（2026-12-03起）
+
+采集入口：AI/大模型/LLM/人工智能 + 开发/研发/后端/前端/全栈/测试/测开/测试开发/评测/QA/SDET + 面经/复盘/凉经/一面/二面/interview。另搜AI平台、模型平台、MLOps、AI应用、智能体、知识库、推理/训练平台、AI Coding和模型质量等，不要求标题出现Infra或Agent。
+
+AI公司普通软件岗、AI应用岗中只有通用八股的面经可收录为相关参考，方向标unknown，不能根据公司名、AI面试形式或一个关键词归为Infra/平台。非AI岗位仅说用AI准备面试、以及AI产品/销售/运营岗不在本次工程岗位采集范围。
+
+分类必须区分：岗位类型（开发/测试开发/测试/评测）与内容方向（可多选）。模型服务、资源管理、发布监控和租户等支持platform；计算通信、硬件与推理运行时支持infra；闭环决策、工具、规划等支持agent；知识检索与业务集成支持application；训练目标/微调等支持model；Judge/数据质量支持evaluation。跨方向保留证据，正文不足标unknown，不强塞Agent或Infra。没有足够正文的候选不自动细分。
+
+允许一篇同时覆盖多个方向；首页、月报、公司页、方向页和热门分榜都会展示，统计同一方向内按来源去重，全库/公司总数仍按来源计一次，不能相加各方向数量。data/directions.json统一控制分类，后续新分类须同步校验和生成器，不能仅改提示词。

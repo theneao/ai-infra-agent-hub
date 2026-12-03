@@ -1,0 +1,42 @@
+[
+  {
+    "id": "infra",
+    "title": "AI Infra",
+    "scope": "推理/训练运行时、并行通信、GPU/NPU、算子、编译与性能优化"
+  },
+  {
+    "id": "agent",
+    "title": "Agent",
+    "scope": "自主执行循环、规划、工具调度、记忆与智能体运行机制"
+  },
+  {
+    "id": "platform",
+    "title": "AI 平台 / MLOps",
+    "scope": "模型/Agent托管平台、资源调度、沙箱、租户权限、发布监控、开发者工具"
+  },
+  {
+    "id": "application",
+    "title": "AI 应用 / RAG",
+    "scope": "业务应用、知识库、检索、模型API接入、AI前后端及全栈工程"
+  },
+  {
+    "id": "model",
+    "title": "模型训练 / 算法",
+    "scope": "微调、后训练、强化学习、数据合成、多模态模型与算法工程"
+  },
+  {
+    "id": "evaluation",
+    "title": "AI 评测 / 数据质量",
+    "scope": "评测集、Judge、模型质量、数据标注与评测反馈闭环；可与其他方向交叉"
+  },
+  {
+    "id": "other",
+    "title": "其他 AI 工程",
+    "scope": "已确认AI技术相关，但不适合归入上述方向"
+  },
+  {
+    "id": "unknown",
+    "title": "AI 相关 / 待细分",
+    "scope": "已确认AI相关，但现有可读内容不足以确定方向"
+  }
+]

@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-02",
-  "added": 15,
+  "checked_at": "2026-12-03",
+  "added": 3,
   "failed_sources": [
     {
       "platform": "小红书",
@@ -11,13 +11,13 @@
       "reason": "仅返回导航；对应条目作为二次整理或待核验候选"
     }
   ],
-  "notes": "回补15条，共24条来源；2026-06至今按公司/岗位/月索引，生成总榜和公司热门主题；日期不明单列；周三/周六更新。",
+  "notes": "扩展全部AI工程开发/测试入口，按正文多方向分类；新增3条宽标题样本，历史24条复核；周三/周六频率不变。",
   "metadata_refresh": {
     "enabled": true,
     "cron_utc": "17 1 * * 3,6",
     "first_run": "success"
   },
-  "total_interview_sources": 24,
+  "total_interview_sources": 27,
   "search_observations": [
     {
       "platform": "小红书",

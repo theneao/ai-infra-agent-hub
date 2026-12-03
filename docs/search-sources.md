@@ -13,11 +13,16 @@
 | 一亩三分地/LeetCode/Reddit | SDET / ML Systems / LLM inference / agent evaluation + interview | 公司、岗位和公开范围；付费内容不绕过 |
 | GitHub | 学习库、面经索引、作者复盘 | 作为线索的条目回查原始来源 |
 
-## 四组轮询关键词
+## 宽搜入口与细分补搜
 
-- AI Infra 开发：vLLM / SGLang / 推理优化 / ML Systems + 面经 / interview。
+- 宽搜开发：AI / 大模型 / LLM / 人工智能 + 开发 / 研发 / 后端 / 前端 / 全栈 + 面经 / interview。
+- 宽搜测试：AI / 大模型 / LLM / 人工智能 + 测试 / 测开 / 测试开发 / SDET / QA / 评测 + 面经。
+- 平台与应用：AI平台 / 模型平台 / MLOps / 训练平台 / 模型服务 / AI应用 / 知识库 + 开发 / 测试 + 面经。
+- Infra补搜：vLLM / SGLang / 推理优化 / ML Systems + 面经 / interview。
 - AI Infra 测开：AI Infra / 推理框架 / GPU / NPU + 测开 / 测试开发 / SDET / QA + 面经。
 - Agent 开发：Agent / Runtime / RAG / MCP + 开发 + 面经。
 - Agent 测开：Agent / 大模型 / Skill / LLM + 测开 / 评测 / evaluation / SDET + 面经。
 
 公司词包括字节、阿里、腾讯、美团、百度、华为、NVIDIA、蔚来和模型公司。先近30天，再90天；历史补录显式标注，不能为了数量推断年份或岗位。
+
+先用宽词发现标题泛化的面经，再读取正文标注方向。不要把只含常规后端知识的AI岗位强行划为平台/Infra；岗位与内容分类依据见更新规则。

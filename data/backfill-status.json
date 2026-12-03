@@ -1,9 +1,9 @@
 {
   "window_start": "2026-06-01",
-  "window_end": "2026-12-02",
-  "checked_at": "2026-12-02",
+  "window_end": "2026-12-03",
+  "checked_at": "2026-12-03",
   "added": 15,
-  "total_sources": 24,
+  "total_sources": 27,
   "coverage_note": "公开网页集中回补，非全网穷尽；按coverage_date（面试日期优先，其次原帖日期，再次明确标注的二次报道日期）建立月份索引。日期不明单列。",
   "pending": [
     {
@@ -20,6 +20,11 @@
       "title": "科大讯飞推理工程部AI Infra一面",
       "url": "https://www.nowcoder.com/discuss/944283905056665600",
       "status": "仅摘要，原帖未稳定返回正文"
+    },
+    {
+      "title": "潞晨科技 AI平台研发 Backend MLOps",
+      "url": "https://www.nowcoder.com/feed/main/detail/c25660323b9b4e30901a5d6914a2ac95",
+      "status": "仅搜索摘要，原帖未返回正文，暂不进入主题统计"
     }
   ],
   "platform_observations": [
