@@ -1198,5 +1198,313 @@
     "verification": "仅二次页面公开预览，原帖本次未返回正文；经历真实性未独立证实",
     "access_level": "public_preview",
     "relevance": "related"
+  },
+  {
+    "id": "weekly-20261205-001",
+    "company": "字节跳动",
+    "company_key": "字节跳动",
+    "title": "字节AI应用开发一面",
+    "url": "https://www.nowcoder.com/feed/main/detail/69d8aa465048412e9d16d2765aecbcba",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/69d8aa465048412e9d16d2765aecbcba",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "development",
+    "role_title": "AI应用开发",
+    "role_evidence": "原帖标题明确AI应用开发。",
+    "track": "agent",
+    "directions": [
+      "agent"
+    ],
+    "direction_evidence": {
+      "agent": "正文追问Agent项目、Skill使用及Harness。"
+    },
+    "classification_basis": "人工核对公开可读正文后归类；岗位身份与内容方向分开，不采用聚合页的推测岗位。",
+    "summary": "Agent项目、AI Coding交付质量与成本，兼有线程池和高并发编码基础。",
+    "tags": [
+      "loop",
+      "tools",
+      "systems"
+    ],
+    "topic_ids": [
+      "loop",
+      "tools",
+      "systems"
+    ],
+    "discovered_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-12-03",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，原帖日期和面试日期均留空。",
+    "date_source_url": "https://finsight.work/articles/details/659",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct",
+    "evidence_url": "https://finsight.work/articles/details/659"
+  },
+  {
+    "id": "weekly-20261205-002",
+    "company": "小红书",
+    "company_key": "小红书",
+    "title": "小红书Agent二面",
+    "url": "https://www.nowcoder.com/feed/main/detail/1ecc830387e1424c89b41fb131bdc267",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/1ecc830387e1424c89b41fb131bdc267",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "unknown",
+    "role_title": "岗位未确认（Agent方向二面）",
+    "role_evidence": "原帖未明确正式岗位；作者个人资料中的算法工程师不能当作本次岗位。",
+    "track": "agent",
+    "directions": [
+      "agent"
+    ],
+    "direction_evidence": {
+      "agent": "正文讨论ReAct、Workflow、长期记忆的冲突、召回和写入。"
+    },
+    "classification_basis": "人工核对公开可读正文后归类；岗位身份与内容方向分开，不采用聚合页的推测岗位。",
+    "summary": "Agent工作流边界、记忆分层与冲突处理，以及产物信息如何进入上下文。",
+    "tags": [
+      "loop",
+      "memory"
+    ],
+    "topic_ids": [
+      "loop",
+      "memory"
+    ],
+    "discovered_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-12-04",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，原帖日期和面试日期均留空。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2661/",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2661/"
+  },
+  {
+    "id": "weekly-20261205-003",
+    "company": "科大讯飞",
+    "company_key": "科大讯飞",
+    "title": "1203 科大讯飞二面（高性能算子开发）",
+    "url": "https://www.nowcoder.com/feed/main/detail/90eae09ffb204b7fac78de49c68c29df",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/90eae09ffb204b7fac78de49c68c29df",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "development",
+    "role_title": "高性能算子开发",
+    "role_evidence": "原帖标题明确算子开发。",
+    "track": "infra",
+    "directions": [
+      "infra"
+    ],
+    "direction_evidence": {
+      "infra": "正文追问多流同步、寄存器与计算资源争抢、卡间通信及host-device拷贝。"
+    },
+    "classification_basis": "人工核对公开可读正文后归类；岗位身份与内容方向分开，不采用聚合页的推测岗位。",
+    "summary": "算子重叠的调度取舍、硬件带宽与锁页内存，另涉及分布式训练和AI辅助Triton开发。",
+    "tags": [
+      "performance",
+      "parallel",
+      "systems"
+    ],
+    "topic_ids": [
+      "performance",
+      "parallel",
+      "systems"
+    ],
+    "discovered_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-12-03",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，原帖日期和面试日期均留空。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2660/",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2660/"
+  },
+  {
+    "id": "weekly-20261205-004",
+    "company": "哔哩哔哩",
+    "company_key": "哔哩哔哩",
+    "title": "B站 AI 工程实习生一面",
+    "url": "https://www.nowcoder.com/feed/main/detail/dec31bd1d767479794e6cf83899dece2",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/dec31bd1d767479794e6cf83899dece2",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "development",
+    "role_title": "AI工程实习生",
+    "role_evidence": "原帖标题与正文自述JD偏模型部署调优；不采用作者前端工程师个人标签。",
+    "track": "infra",
+    "directions": [
+      "infra"
+    ],
+    "direction_evidence": {
+      "infra": "二次正文明确vLLM优化、KV与前缀缓存、TTFT及推理工程手段。"
+    },
+    "classification_basis": "人工核对公开可读正文后归类；岗位身份与内容方向分开，不采用聚合页的推测岗位。",
+    "summary": "原帖仅见岗位说明；题目由二次正文核对，涉及推理缓存与TTFT优化、语音服务及算法。",
+    "tags": [
+      "kv",
+      "performance",
+      "systems"
+    ],
+    "topic_ids": [
+      "kv",
+      "performance",
+      "systems"
+    ],
+    "discovered_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-11-27",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，原帖日期和面试日期均留空。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2590/",
+    "source_type": "二次整理",
+    "verification": "原帖仅返回简短文字，题目依据二次正文；经历真实性未独立证实",
+    "access_level": "secondary_body",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2590/"
+  },
+  {
+    "id": "weekly-20261205-005",
+    "company": "公司未注明",
+    "company_key": "未注明（上海国企）",
+    "title": "上海国企（公司未注明）",
+    "url": "https://www.nowcoder.com/discuss/952323301043466240",
+    "original_url": "https://www.nowcoder.com/discuss/952323301043466240",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "unknown",
+    "role_title": "岗位未确认（测试相关面试）",
+    "role_evidence": "正文仅说明既往测试背景并询问Agent测试；聚合页测试开发为推测，故不确认本次岗位。",
+    "track": "agent",
+    "directions": [
+      "agent",
+      "platform",
+      "evaluation"
+    ],
+    "direction_evidence": {
+      "agent": "正文询问业务Agent的沙盒执行、测试与典型bad case。",
+      "platform": "正文询问代码执行位置和沙盒隔离。",
+      "evaluation": "正文直接询问Agent性能测试、安全测试与线上吞吐。"
+    },
+    "classification_basis": "人工核对公开可读正文后归类；岗位身份与内容方向分开，不采用聚合页的推测岗位。",
+    "summary": "Agent执行隔离、性能与安全测试、bad case及通用自动化基础；公司和正式岗位未公开。",
+    "tags": [
+      "reliability",
+      "performance",
+      "debug",
+      "test_automation",
+      "systems"
+    ],
+    "topic_ids": [
+      "reliability",
+      "performance",
+      "debug",
+      "test_automation",
+      "systems"
+    ],
+    "discovered_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-11-17",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，原帖日期和面试日期均留空。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2472/",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2472/"
+  },
+  {
+    "id": "weekly-20261205-006",
+    "company": "公司未注明",
+    "company_key": "未注明（BenchMark服务初创）",
+    "title": "BenchMark服务初创公司测试面经",
+    "url": "https://www.nowcoder.com/discuss/955424955120812032",
+    "original_url": "https://www.nowcoder.com/discuss/955424955120812032",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "sdet",
+    "role_title": "测试",
+    "role_evidence": "原帖标题明确测试，未给出企业名称；不将BenchMark当公司名。",
+    "track": "evaluation",
+    "directions": [
+      "evaluation",
+      "agent"
+    ],
+    "direction_evidence": {
+      "evaluation": "公开预览包含Agent评测项目、case设计与评测维度。",
+      "agent": "公开预览包含A2A、MCP、Skill与工具调用关系。"
+    },
+    "classification_basis": "人工核对公开可读正文后归类；岗位身份与内容方向分开，不采用聚合页的推测岗位。",
+    "summary": "只核对公开预览中的评测维度与工具协议问题；原帖返回导航，未读取受限余文。",
+    "tags": [
+      "evaluation",
+      "tools"
+    ],
+    "topic_ids": [
+      "evaluation",
+      "tools"
+    ],
+    "discovered_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-11-26",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，原帖日期和面试日期均留空。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2506/",
+    "source_type": "二次整理",
+    "verification": "仅读取二次页面公开预览，原帖未返回正文；不包含登录后的题目",
+    "access_level": "public_preview",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2506/"
+  },
+  {
+    "id": "weekly-20261205-007",
+    "company": "Flipkart",
+    "company_key": "Flipkart",
+    "title": "Flipkart AI Engineer 2",
+    "url": "https://leetcode.com/discuss/post/8355108/flipkart-ai-engineer-2-by-anonymous_user-x10n/",
+    "original_url": "https://leetcode.com/discuss/post/8355108/flipkart-ai-engineer-2-by-anonymous_user-x10n/",
+    "original_website": "LeetCode Discuss",
+    "platform": "LeetCode Discuss",
+    "role": "development",
+    "role_title": "AI Engineer 2",
+    "role_evidence": "原帖标题明确AI Engineer 2。",
+    "track": "unknown",
+    "directions": [
+      "unknown"
+    ],
+    "direction_evidence": {
+      "unknown": "正文仅描述AI辅助编程面试流程和运行交付要求，缺少岗位工作内容，不据此认定Agent或Infra。"
+    },
+    "classification_basis": "人工核对公开可读正文后归类；岗位身份与内容方向分开，不采用聚合页的推测岗位。",
+    "summary": "AI工程岗位亲历自述，一小时使用编程助手完成并运行方案；未披露具体业务题目，不标注猜测主题。",
+    "tags": [
+      "AI Coding",
+      "面试流程"
+    ],
+    "topic_ids": [],
+    "discovered_at": "2026-12-05",
+    "checked_at": "2026-12-05",
+    "interview_date": null,
+    "published_at": "2026-06-24",
+    "coverage_date": "2026-06-24",
+    "date_evidence": "原帖明确发布日期Jun 24, 2026；未提供具体面试日期。",
+    "date_source_url": "https://leetcode.com/discuss/post/8355108/flipkart-ai-engineer-2-by-anonymous_user-x10n/",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct"
   }
 ]

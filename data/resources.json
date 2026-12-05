@@ -2,10 +2,10 @@
   {
     "repo": "GeeeekExplorer/nano-vllm",
     "url": "https://github.com/GeeeekExplorer/nano-vllm",
-    "stars": 16685,
+    "stars": 16714,
     "pushed_at": "2026-04-26T05:10:12Z",
     "description": "Nano vLLM",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "学习实现",
     "level": "入门",
     "learn": "读请求生命周期、调度与 KV 管理；实现一个最小实验。"
@@ -13,10 +13,10 @@
   {
     "repo": "sgl-project/mini-sglang",
     "url": "https://github.com/sgl-project/mini-sglang",
-    "stars": 5701,
+    "stars": 5707,
     "pushed_at": "2026-05-17T12:37:42Z",
     "description": "A compact implementation of SGLang, designed to demystify the complexities of modern LLM serving systems.",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "学习实现",
     "level": "入门进阶",
     "learn": "结合 SGLang 理解简化服务引擎；与生产实现对照。"
@@ -24,10 +24,10 @@
   {
     "repo": "datawhalechina/zero-to-sglang",
     "url": "https://github.com/datawhalechina/zero-to-sglang",
-    "stars": 2436,
-    "pushed_at": "2026-12-02T11:39:48Z",
+    "stars": 2448,
+    "pushed_at": "2026-12-04T16:32:37Z",
     "description": "Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then read the real SGLang source and land your first PR. Available in English and Chinese.",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "系统课程",
     "level": "入门进阶",
     "learn": "按中英双语课程从推理概念走到源码和贡献。"
@@ -35,10 +35,10 @@
   {
     "repo": "vllm-project/vllm",
     "url": "https://github.com/vllm-project/vllm",
-    "stars": 98068,
-    "pushed_at": "2026-12-03T02:54:32Z",
+    "stars": 98216,
+    "pushed_at": "2026-12-04T23:03:15Z",
     "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "生产框架",
     "level": "进阶",
     "learn": "请求调度、分页 KV、前缀缓存、分布式执行。"
@@ -46,10 +46,10 @@
   {
     "repo": "sgl-project/sglang",
     "url": "https://github.com/sgl-project/sglang",
-    "stars": 39313,
-    "pushed_at": "2026-12-03T03:06:32Z",
+    "stars": 39410,
+    "pushed_at": "2026-12-05T00:17:30Z",
     "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "生产框架",
     "level": "进阶",
     "learn": "前缀复用、调度与多模态推理。"
@@ -57,10 +57,10 @@
   {
     "repo": "NVIDIA/TensorRT-LLM",
     "url": "https://github.com/NVIDIA/TensorRT-LLM",
-    "stars": 15185,
-    "pushed_at": "2026-12-03T03:01:10Z",
+    "stars": 15201,
+    "pushed_at": "2026-12-05T00:03:18Z",
     "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "生产框架",
     "level": "进阶",
     "learn": "GPU 推理优化、量化与部署。"
@@ -68,10 +68,10 @@
   {
     "repo": "InternLM/lmdeploy",
     "url": "https://github.com/InternLM/lmdeploy",
-    "stars": 8166,
-    "pushed_at": "2026-12-03T02:30:58Z",
+    "stars": 8167,
+    "pushed_at": "2026-12-04T09:20:06Z",
     "description": "LMDeploy is a toolkit for compressing, deploying, and serving LLMs.",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "生产框架",
     "level": "进阶",
     "learn": "模型压缩、部署与服务对比。"
@@ -79,10 +79,10 @@
   {
     "repo": "ggml-org/llama.cpp",
     "url": "https://github.com/ggml-org/llama.cpp",
-    "stars": 137061,
-    "pushed_at": "2026-12-03T02:53:11Z",
+    "stars": 137300,
+    "pushed_at": "2026-12-04T23:26:46Z",
     "description": "LLM inference in C/C++",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "生产框架",
     "level": "入门进阶",
     "learn": "C/C++ 推理、量化和本地部署。"
@@ -90,10 +90,10 @@
   {
     "repo": "flashinfer-ai/flashinfer",
     "url": "https://github.com/flashinfer-ai/flashinfer",
-    "stars": 7053,
-    "pushed_at": "2026-12-03T03:05:19Z",
+    "stars": 7063,
+    "pushed_at": "2026-12-05T00:03:32Z",
     "description": "FlashInfer: Kernel Library for LLM Serving",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "底层组件",
     "level": "高级",
     "learn": "从推理框架向注意力等 GPU kernel 下钻。"
@@ -101,10 +101,10 @@
   {
     "repo": "kvcache-ai/Mooncake",
     "url": "https://github.com/kvcache-ai/Mooncake",
-    "stars": 7185,
-    "pushed_at": "2026-12-03T02:42:42Z",
+    "stars": 7197,
+    "pushed_at": "2026-12-04T11:59:44Z",
     "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "分布式组件",
     "level": "高级",
     "learn": "KV 传输、缓存与 PD 分离。"
@@ -112,10 +112,10 @@
   {
     "repo": "xlite-dev/Awesome-LLM-Inference",
     "url": "https://github.com/xlite-dev/Awesome-LLM-Inference",
-    "stars": 5571,
-    "pushed_at": "2026-12-02T05:30:28Z",
+    "stars": 5574,
+    "pushed_at": "2026-12-03T04:52:11Z",
     "description": "📚A curated list of Awesome LLM/VLM Inference Papers with Codes: Flash-Attention, Paged-Attention, WINT8/4, Parallelism, etc.🎉",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "论文索引",
     "level": "进阶",
     "learn": "按注意力、量化、并行方向追论文与代码。"
@@ -123,12 +123,23 @@
   {
     "repo": "Zchary1106/agent-interview-hub",
     "url": "https://github.com/Zchary1106/agent-interview-hub",
-    "stars": 1047,
+    "stars": 1067,
     "pushed_at": "2026-10-23T14:04:30Z",
     "description": "AI Agent 工程师面试资料库 - 国内大厂面经、岗位要求、高频面试题",
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-05",
     "category": "面试学习库",
     "level": "入门进阶",
     "learn": "作为线索入口，面经真实性仍需回查原始来源。"
+  },
+  {
+    "repo": "WilsonZheng0327/learning-sglang",
+    "url": "https://github.com/WilsonZheng0327/learning-sglang",
+    "stars": 29,
+    "pushed_at": "2026-11-15T21:54:05Z",
+    "description": "Motivation-driven, visualization-first walkthrough of LLM inference",
+    "checked_at": "2026-12-05",
+    "category": "精选补充",
+    "level": "入门",
+    "learn": "低star精选：用逐步可视化理解KV、调度与前缀缓存；已上线基础与单卡章节，多卡/PD章节仍计划中。"
   }
 ]

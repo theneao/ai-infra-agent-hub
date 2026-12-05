@@ -1,33 +1,67 @@
 {
-  "checked_at": "2026-12-03",
-  "added": 3,
+  "checked_at": "2026-12-05",
+  "added": 7,
   "failed_sources": [
     {
-      "platform": "小红书",
-      "reason": "3条回查链接返回无效链接页，未收录为已读原帖"
+      "platform": "牛客",
+      "url": "https://www.nowcoder.com/discuss/955424955120812032",
+      "reason": "BenchMark原帖仅返回导航；仅收录二次页面公开预览。"
     },
     {
-      "platform": "部分牛客原帖",
-      "reason": "仅返回导航；对应条目作为二次整理或待核验候选"
+      "platform": "面栈",
+      "url": "https://mianstack.com/interview/mj-nc-2026-0977/",
+      "reason": "B站测开二面页面访问错误，保留候选，不声称无新增。"
     }
   ],
-  "notes": "扩展全部AI工程开发/测试入口，按正文多方向分类；新增3条宽标题样本，历史24条复核；周三/周六频率不变。",
+  "notes": "宽搜AI开发/研发/后端/前端/全栈及测试/QA/SDET/评测，再依据正文分类。新增7篇，其中历史回补4篇、近期3篇；保留原27条人工标注。正式岗位未知不推测；原帖年份未知仅使用二次报道coverage_date。新增1个低star可视化精选；周三/周六不变。",
   "metadata_refresh": {
     "enabled": true,
     "cron_utc": "17 1 * * 3,6",
     "first_run": "success"
   },
-  "total_interview_sources": 27,
+  "total_interview_sources": 34,
   "search_observations": [
     {
-      "platform": "小红书",
-      "status": "no_verified_original",
-      "detail": "已尝试站点限定搜索，尚未获得可核验原帖；公司名为小红书的牛客帖子不算小红书平台来源。"
+      "platform": "牛客",
+      "status": "verified_additions",
+      "added": 6,
+      "detail": "新增6条牛客来源：4条原帖正文、1条原帖仅岗位说明而题目见二次正文、1条原帖仅导航而收录公开预览；可读范围分别标注。"
     },
     {
-      "platform": "脉脉/知乎/B站",
-      "status": "no_verified_original",
-      "detail": "本轮搜索未收录可核验的匹配原帖；仍作为后续来源。"
+      "platform": "小红书",
+      "status": "no_verified_match",
+      "added": 0,
+      "detail": "两引擎站点限定检索未获得可核验笔记；牛客上的小红书公司面经不计本平台来源。"
+    },
+    {
+      "platform": "脉脉",
+      "status": "no_verified_match",
+      "added": 0,
+      "detail": "站点限定搜索仅见无关页面，未获得匹配原帖。"
+    },
+    {
+      "platform": "知乎/B站/公众号/掘金/CSDN",
+      "status": "no_verified_match",
+      "added": 0,
+      "detail": "已轮换站点检索，结果主要指向其他平台转载，未核验这些平台的新原帖。"
+    },
+    {
+      "platform": "一亩三分地/Reddit/个人博客",
+      "status": "candidates_only",
+      "added": 0,
+      "detail": "检索到索引、求职准备讨论或窗口外条目；候选另列，不据搜索摘要标主题。"
+    },
+    {
+      "platform": "LeetCode Discuss",
+      "status": "verified_additions",
+      "added": 1,
+      "detail": "新增6月24日AI Engineer 2原帖；只有AI编程面试形式，内容方向unknown。"
+    },
+    {
+      "platform": "GitHub",
+      "status": "resource_added",
+      "added": 1,
+      "detail": "已读learning-sglang官方README，低star精选并明确计划章节；刷新全部13个项目真实元数据。"
     }
   ],
   "scheduled_search": {
@@ -38,6 +72,116 @@
       "SA"
     ],
     "approximate_hour": 8,
-    "next_scheduled_date": "2026-12-05"
-  }
+    "next_scheduled_date": "2026-12-09"
+  },
+  "last_successful_check_at": "2026-12-05",
+  "search_window": {
+    "previous_check": "2026-12-03",
+    "overlap_start": "2026-11-26",
+    "window_end": "2026-12-05",
+    "historical_start": "2026-06-01"
+  },
+  "added_by_primary_direction": {
+    "agent": 3,
+    "infra": 2,
+    "evaluation": 1,
+    "unknown": 1
+  },
+  "added_by_direction": {
+    "agent": 4,
+    "infra": 2,
+    "platform": 1,
+    "evaluation": 2,
+    "unknown": 1
+  },
+  "added_by_role": {
+    "development": 4,
+    "unknown": 2,
+    "sdet": 1
+  },
+  "search_engines": [
+    "system1_search_query",
+    "system2_search_query"
+  ],
+  "coverage": {
+    "known_companies": 15,
+    "unnamed_company_groups": 2,
+    "coverage_months": {
+      "2026-06": 5,
+      "2026-07": 3,
+      "2026-08": 3,
+      "2026-09": 7,
+      "2026-10": 2,
+      "2026-11": 8,
+      "2026-12": 3
+    },
+    "unknown_date_sources": 3
+  },
+  "topic_changes": [
+    {
+      "topic_id": "evaluation",
+      "source_count": 13,
+      "delta": 1
+    },
+    {
+      "topic_id": "systems",
+      "source_count": 12,
+      "delta": 4
+    },
+    {
+      "topic_id": "memory",
+      "source_count": 11,
+      "delta": 1
+    },
+    {
+      "topic_id": "tools",
+      "source_count": 11,
+      "delta": 2
+    },
+    {
+      "topic_id": "loop",
+      "source_count": 10,
+      "delta": 2
+    },
+    {
+      "topic_id": "test_automation",
+      "source_count": 7,
+      "delta": 1
+    },
+    {
+      "topic_id": "performance",
+      "source_count": 6,
+      "delta": 3
+    },
+    {
+      "topic_id": "reliability",
+      "source_count": 6,
+      "delta": 1
+    },
+    {
+      "topic_id": "debug",
+      "source_count": 4,
+      "delta": 1
+    },
+    {
+      "topic_id": "parallel",
+      "source_count": 4,
+      "delta": 1
+    },
+    {
+      "topic_id": "rag",
+      "source_count": 4,
+      "delta": 0
+    },
+    {
+      "topic_id": "kv",
+      "source_count": 3,
+      "delta": 1
+    },
+    {
+      "topic_id": "correctness",
+      "source_count": 2,
+      "delta": 0
+    }
+  ]
 }

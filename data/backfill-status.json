@@ -1,9 +1,9 @@
 {
   "window_start": "2026-06-01",
-  "window_end": "2026-12-03",
-  "checked_at": "2026-12-03",
-  "added": 15,
-  "total_sources": 27,
+  "window_end": "2026-12-05",
+  "checked_at": "2026-12-05",
+  "added": 4,
+  "total_sources": 34,
   "coverage_note": "公开网页集中回补，非全网穷尽；按coverage_date（面试日期优先，其次原帖日期，再次明确标注的二次报道日期）建立月份索引。日期不明单列。",
   "pending": [
     {
@@ -25,18 +25,75 @@
       "title": "潞晨科技 AI平台研发 Backend MLOps",
       "url": "https://www.nowcoder.com/feed/main/detail/c25660323b9b4e30901a5d6914a2ac95",
       "status": "仅搜索摘要，原帖未返回正文，暂不进入主题统计"
+    },
+    {
+      "title": "总结下秋招被问到的关于AI的面试题",
+      "url": "https://www.nowcoder.com/feed/main/detail/f4bf94ebaa724cc5ac704f8237863181",
+      "status": "正文可读但仅显示02-24，年份未确认且可能窗口外，不入榜"
+    },
+    {
+      "title": "哔哩哔哩测试开发实习 AI测试",
+      "url": "https://mianjingku.com/mianjing/bilibili-ceshi-kaifa-intern/s82sh85bx1",
+      "status": "仅1道公开题与付费摘要，未找到原帖，候选不入榜"
+    },
+    {
+      "title": "哔哩哔哩测开二面",
+      "url": "https://mianstack.com/interview/mj-nc-2026-0977/",
+      "status": "访问错误，未核验正文"
+    },
+    {
+      "title": "小红书国内电商AI全栈二面",
+      "url": "https://mianstack.com/interview/mj-nc-2026-2604/",
+      "status": "仅预览通用开源经历，尚未核对AI正文和原帖"
+    },
+    {
+      "title": "LLM Inference Role面试总结",
+      "url": "https://www.1point3acres.com/bbs/thread-1188659-1-1.html",
+      "status": "仅搜索摘要待核验，未入统计"
     }
   ],
   "platform_observations": [
     {
+      "platform": "牛客",
+      "status": "verified_additions",
+      "added": 6,
+      "detail": "新增6条牛客来源：4条原帖正文、1条原帖仅岗位说明而题目见二次正文、1条原帖仅导航而收录公开预览；可读范围分别标注。"
+    },
+    {
       "platform": "小红书",
-      "status": "unreadable_links",
-      "note": "尝试从公开索引回查3条来源，均返回无效链接错误页；未作为已读面经收录，未保存链接中的会话/签名参数。"
+      "status": "no_verified_match",
+      "added": 0,
+      "detail": "两引擎站点限定检索未获得可核验笔记；牛客上的小红书公司面经不计本平台来源。"
     },
     {
       "platform": "脉脉",
       "status": "no_verified_match",
-      "note": "限定站点检索未获得可核验匹配原帖。"
+      "added": 0,
+      "detail": "站点限定搜索仅见无关页面，未获得匹配原帖。"
+    },
+    {
+      "platform": "知乎/B站/公众号/掘金/CSDN",
+      "status": "no_verified_match",
+      "added": 0,
+      "detail": "已轮换站点检索，结果主要指向其他平台转载，未核验这些平台的新原帖。"
+    },
+    {
+      "platform": "一亩三分地/Reddit/个人博客",
+      "status": "candidates_only",
+      "added": 0,
+      "detail": "检索到索引、求职准备讨论或窗口外条目；候选另列，不据搜索摘要标主题。"
+    },
+    {
+      "platform": "LeetCode Discuss",
+      "status": "verified_additions",
+      "added": 1,
+      "detail": "新增6月24日AI Engineer 2原帖；只有AI编程面试形式，内容方向unknown。"
+    },
+    {
+      "platform": "GitHub",
+      "status": "resource_added",
+      "added": 1,
+      "detail": "已读learning-sglang官方README，低star精选并明确计划章节；刷新全部13个项目真实元数据。"
     }
   ]
 }
