@@ -12,24 +12,24 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | 16,714 | 2026-12-05 | 读请求生命周期、调度与 KV 管理；实现一个最小实验。 |
+| [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | 16,715 | 2026-12-05 | 读请求生命周期、调度与 KV 管理；实现一个最小实验。 |
 | [sgl-project/mini-sglang](https://github.com/sgl-project/mini-sglang) | 5,707 | 2026-12-05 | 结合 SGLang 理解简化服务引擎；与生产实现对照。 |
 
 ### 系统课程
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | 2,448 | 2026-12-05 | 按中英双语课程从推理概念走到源码和贡献。 |
+| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | 2,449 | 2026-12-05 | 按中英双语课程从推理概念走到源码和贡献。 |
 
 ### 生产框架
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,300 | 2026-12-05 | C/C++ 推理、量化和本地部署。 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,216 | 2026-12-05 | 请求调度、分页 KV、前缀缓存、分布式执行。 |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,410 | 2026-12-05 | 前缀复用、调度与多模态推理。 |
-| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | 15,201 | 2026-12-05 | GPU 推理优化、量化与部署。 |
-| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | 8,167 | 2026-12-05 | 模型压缩、部署与服务对比。 |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,358 | 2026-12-05 | C/C++ 推理、量化和本地部署。 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,236 | 2026-12-05 | 请求调度、分页 KV、前缀缓存、分布式执行。 |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,425 | 2026-12-05 | 前缀复用、调度与多模态推理。 |
+| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | 15,202 | 2026-12-05 | GPU 推理优化、量化与部署。 |
+| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | 8,168 | 2026-12-05 | 模型压缩、部署与服务对比。 |
 
 ### 底层组件
 
@@ -41,7 +41,7 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | 7,197 | 2026-12-05 | KV 传输、缓存与 PD 分离。 |
+| [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | 7,196 | 2026-12-05 | KV 传输、缓存与 PD 分离。 |
 
 ### 论文索引
 
@@ -53,7 +53,7 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [Zchary1106/agent-interview-hub](https://github.com/Zchary1106/agent-interview-hub) | 1,067 | 2026-12-05 | 作为线索入口，面经真实性仍需回查原始来源。 |
+| [Zchary1106/agent-interview-hub](https://github.com/Zchary1106/agent-interview-hub) | 1,069 | 2026-12-05 | 作为线索入口，面经真实性仍需回查原始来源。 |
 
 ### 精选补充
 
