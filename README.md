@@ -25,7 +25,7 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 138,297 | 2026-12-09 | C/C++ 推理、量化和本地部署。 |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 138,299 | 2026-12-09 | C/C++ 推理、量化和本地部署。 |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,511 | 2026-12-09 | 请求调度、分页 KV、前缀缓存、分布式执行。 |
 | [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,583 | 2026-12-09 | 前缀复用、调度与多模态推理。 |
 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | 15,226 | 2026-12-09 | GPU 推理优化、量化与部署。 |

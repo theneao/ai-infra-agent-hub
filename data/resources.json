@@ -47,7 +47,7 @@
     "repo": "sgl-project/sglang",
     "url": "https://github.com/sgl-project/sglang",
     "stars": 39583,
-    "pushed_at": "2026-12-09T00:26:10Z",
+    "pushed_at": "2026-12-09T00:32:17Z",
     "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
     "checked_at": "2026-12-09",
     "category": "生产框架",
@@ -79,7 +79,7 @@
   {
     "repo": "ggml-org/llama.cpp",
     "url": "https://github.com/ggml-org/llama.cpp",
-    "stars": 138297,
+    "stars": 138299,
     "pushed_at": "2026-12-09T00:27:53Z",
     "description": "LLM inference in C/C++",
     "checked_at": "2026-12-09",
