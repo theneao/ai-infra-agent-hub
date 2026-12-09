@@ -1262,7 +1262,7 @@
     "direction_evidence": {
       "agent": "正文讨论ReAct、Workflow、长期记忆的冲突、召回和写入。"
     },
-    "classification_basis": "人工核对公开可读正文后归类；岗位身份与内容方向分开，不采用聚合页的推测岗位。",
+    "classification_basis": "人工核对公开可读正文后归类；岗位身份与内容方向分开，不采用聚合页的推测岗位。 本轮复核：Agent内容证据保留，亲历身份未确认；不采用聚合页推测的AI应用开发岗位。",
     "summary": "Agent工作流边界、记忆分层与冲突处理，以及产物信息如何进入上下文。",
     "tags": [
       "loop",
@@ -1273,17 +1273,18 @@
       "memory"
     ],
     "discovered_at": "2026-12-05",
-    "checked_at": "2026-12-05",
+    "checked_at": "2026-12-09",
     "interview_date": null,
     "published_at": null,
     "coverage_date": "2026-12-04",
     "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，原帖日期和面试日期均留空。",
     "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2661/",
-    "source_type": "亲历分享（作者自述）",
-    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "source_type": "面经题目整理（亲历未确认）",
+    "verification": "上轮读取过原帖正文；本轮回读仅返回导航，二次核验页明确亲历来源未确认。",
     "access_level": "body_read",
     "relevance": "direct",
-    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2661/"
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2661/",
+    "previous_source_type": "亲历分享（作者自述）"
   },
   {
     "id": "weekly-20261205-003",
@@ -1506,5 +1507,415 @@
     "verification": "已读取原帖正文；经历真实性未独立证实",
     "access_level": "body_read",
     "relevance": "direct"
+  },
+  {
+    "id": "weekly-20261209-001",
+    "company": "蔚来",
+    "company_key": "蔚来",
+    "title": "蔚来大模型一面面经",
+    "url": "https://www.nowcoder.com/feed/main/detail/e6c95924aefe4d85bcb32c4d6fefa8fd",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/e6c95924aefe4d85bcb32c4d6fefa8fd",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "unknown",
+    "role_title": "岗位未确认（大模型方向）",
+    "role_evidence": "原帖未说明开发、测试或算法正式岗位；聚合页明确大模型研发系内容推断。",
+    "track": "model",
+    "directions": [
+      "model",
+      "agent",
+      "evaluation"
+    ],
+    "direction_evidence": {
+      "model": "正文问CPT/SFT、损失优化、PPO Critic及GAE。",
+      "agent": "正文问DeepResearch运行机制和上下文压缩的信息保真。",
+      "evaluation": "正文问数据特征有效性、模型达标与能力遗忘，以及embedding代码理解验证。"
+    },
+    "classification_basis": "人工核对本轮实际可读正文；正式岗位、内容方向与作者身份独立判断，聚合页推测不当正式岗位。",
+    "summary": "训练目标与奖励估计、能力验证，兼及研究型Agent与上下文压缩；未确认发帖人亲历。",
+    "tags": [
+      "evaluation",
+      "loop",
+      "memory",
+      "model_training"
+    ],
+    "topic_ids": [
+      "evaluation",
+      "loop",
+      "memory",
+      "model_training"
+    ],
+    "discovered_at": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-12-07",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，不回填原帖或面试日期。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2805/",
+    "source_type": "面经题目整理（亲历未确认）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2805/"
+  },
+  {
+    "id": "weekly-20261209-002",
+    "company": "公司未注明",
+    "company_key": "未注明（RAG面试官记录）",
+    "title": "985本科港大硕士，RAG项目面试记录",
+    "url": "https://www.nowcoder.com/discuss/959131488123994112",
+    "original_url": "https://www.nowcoder.com/discuss/959131488123994112",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "unknown",
+    "role_title": "AI应用岗（岗位类型未确认）",
+    "role_evidence": "二次预览正文称初级AI应用岗，未明确正式开发/算法等类型。",
+    "track": "application",
+    "directions": [
+      "application",
+      "agent",
+      "evaluation"
+    ],
+    "direction_evidence": {
+      "application": "可读预览讨论父子分块、BM25与向量混合召回、RRF和重排。",
+      "agent": "可读预览讨论LangGraph并行分支、状态合并和补搜循环。",
+      "evaluation": "可读预览追问nDCG基线、相对提升与百分点，以及指标和报告质量的关系。"
+    },
+    "classification_basis": "人工核对本轮实际可读正文；正式岗位、内容方向与作者身份独立判断，聚合页推测不当正式岗位。",
+    "summary": "面试官视角复盘检索系统，强调区分搜索失败与无结果、说明实验基线和提升口径；公开预览之外未读取。",
+    "tags": [
+      "rag",
+      "loop",
+      "reliability",
+      "evaluation",
+      "systems"
+    ],
+    "topic_ids": [
+      "rag",
+      "loop",
+      "reliability",
+      "evaluation",
+      "systems"
+    ],
+    "discovered_at": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-12-06",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，不回填原帖或面试日期。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2810/",
+    "source_type": "面试官自述（公开预览）",
+    "verification": "仅读取二次页面公开预览；原帖读取不稳定，不包含登录后题目",
+    "access_level": "public_preview",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2810/"
+  },
+  {
+    "id": "weekly-20261209-003",
+    "company": "欢乐互娱",
+    "company_key": "欢乐互娱",
+    "title": "12月首面速通成功（AI应用后端开发）",
+    "url": "https://www.nowcoder.com/feed/main/detail/00fa216bdbce4b32ae4f6a89dffe67c9",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/00fa216bdbce4b32ae4f6a89dffe67c9",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "development",
+    "role_title": "AI应用后端开发",
+    "role_evidence": "公开预览原文自述欢乐互娱-AI应用后端开发。",
+    "track": "application",
+    "directions": [
+      "application",
+      "agent"
+    ],
+    "direction_evidence": {
+      "application": "公开预览含视频素材生成管线和RAG局限。",
+      "agent": "公开预览含上下文压缩、工具调用前失败和任务恢复。"
+    },
+    "classification_basis": "人工核对本轮实际可读正文；正式岗位、内容方向与作者身份独立判断，聚合页推测不当正式岗位。",
+    "summary": "AI应用后端项目追问，集中在流式中断、持久化与工具调用之间的失败边界；作者回答不当标准答案。",
+    "tags": [
+      "memory",
+      "reliability",
+      "rag"
+    ],
+    "topic_ids": [
+      "memory",
+      "reliability",
+      "rag"
+    ],
+    "discovered_at": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-12-03",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，不回填原帖或面试日期。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2654/",
+    "source_type": "二次整理",
+    "verification": "仅读取二次页面公开预览；原帖读取不稳定，不包含登录后题目",
+    "access_level": "public_preview",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2654/"
+  },
+  {
+    "id": "weekly-20261209-004",
+    "company": "深信服",
+    "company_key": "深信服",
+    "title": "深信服二面（AI测开）",
+    "url": "https://www.nowcoder.com/feed/main/detail/62f4bd9e4b3c4d1d9af38612df8be4da",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/62f4bd9e4b3c4d1d9af38612df8be4da",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "sdet",
+    "role_title": "AI测开",
+    "role_evidence": "原帖正文明确11/9，AI测开。",
+    "track": "application",
+    "directions": [
+      "application",
+      "evaluation"
+    ],
+    "direction_evidence": {
+      "application": "正文讨论用大模型生成测试用例及模型在系统中的职责。",
+      "evaluation": "正文追问互斥/依赖因子约束、非法组合过滤后的覆盖缺失与完整覆盖验证。"
+    },
+    "classification_basis": "人工核对本轮实际可读正文；正式岗位、内容方向与作者身份独立判断，聚合页推测不当正式岗位。",
+    "summary": "约束组合与覆盖策略是重点，不因用到大模型就认定为Agent或Infra；11/9年份未独立确认。",
+    "tags": [
+      "test_automation",
+      "evaluation"
+    ],
+    "topic_ids": [
+      "test_automation",
+      "evaluation"
+    ],
+    "discovered_at": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-11-12",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，不回填原帖或面试日期。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-1003/",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-1003/"
+  },
+  {
+    "id": "weekly-20261209-005",
+    "company": "智书企飞",
+    "company_key": "智书企飞",
+    "title": "智书企飞测开 面经",
+    "url": "https://www.nowcoder.com/feed/main/detail/869558c111a3428b8ff77581d023f8ff",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/869558c111a3428b8ff77581d023f8ff",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "sdet",
+    "role_title": "AI测试开发工程师",
+    "role_evidence": "原帖正文明确面试岗位AI测试开发工程师。",
+    "track": "unknown",
+    "directions": [
+      "unknown"
+    ],
+    "direction_evidence": {
+      "unknown": "AI岗位明确，但正文主要为合同审批测试、自动化、测试流程和网络基础；AI仅问辅助工具使用，缺少方向机制证据。"
+    },
+    "classification_basis": "人工核对本轮实际可读正文；正式岗位、内容方向与作者身份独立判断，聚合页推测不当正式岗位。",
+    "summary": "一文记录8月11/13/14日三轮，按首场日期归档；正式AI测开岗位，具体内容方向待细分。",
+    "tags": [
+      "systems"
+    ],
+    "topic_ids": [
+      "systems"
+    ],
+    "discovered_at": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "interview_date": "2026-08-11",
+    "published_at": null,
+    "coverage_date": "2026-08-11",
+    "date_evidence": "原帖正文明确2026/8/11、8/13、8/14面试；一条来源按首场日期归档，未将二次页9/30作为原帖日期。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-0911/",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-0911/"
+  },
+  {
+    "id": "weekly-20261209-006",
+    "company": "哔哩哔哩",
+    "company_key": "哔哩哔哩",
+    "title": "B站测试开发实习二面面经｜45分钟真实复盘",
+    "url": "https://www.nowcoder.com/discuss/950351127407587328",
+    "original_url": "https://www.nowcoder.com/discuss/950351127407587328",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "sdet",
+    "role_title": "测试开发实习",
+    "role_evidence": "原帖标题明确测试开发实习二面。",
+    "track": "application",
+    "directions": [
+      "application"
+    ],
+    "direction_evidence": {
+      "application": "已读正文含RAG项目文档解析、分块、存储检索和生成链路；其余为通用测试基础。"
+    },
+    "classification_basis": "人工核对本轮实际可读正文；正式岗位、内容方向与作者身份独立判断，聚合页推测不当正式岗位。",
+    "summary": "测试实习面试中的RAG项目深挖，以及编码、网络和优惠券测试；相关参考，不宣称AI测试专岗。",
+    "tags": [
+      "rag",
+      "systems",
+      "debug"
+    ],
+    "topic_ids": [
+      "rag",
+      "systems",
+      "debug"
+    ],
+    "discovered_at": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-11-12",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，不回填原帖或面试日期。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-0977/",
+    "source_type": "亲历分享（作者自述）",
+    "verification": "本轮首次读取原帖正文，后续回读仅返回导航；题目以已读正文为准，经历真实性未独立证实。",
+    "access_level": "body_read",
+    "relevance": "related",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-0977/"
+  },
+  {
+    "id": "weekly-20261209-007",
+    "company": "潞晨科技",
+    "company_key": "潞晨科技",
+    "title": "AI平台研发工程师（Backend, MLOps）一面技术面经",
+    "url": "https://www.nowcoder.com/feed/main/detail/c25660323b9b4e30901a5d6914a2ac95",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/c25660323b9b4e30901a5d6914a2ac95",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "development",
+    "role_title": "AI平台研发工程师（Backend, MLOps）",
+    "role_evidence": "原帖标题明确研发岗位。",
+    "track": "agent",
+    "directions": [
+      "agent",
+      "application"
+    ],
+    "direction_evidence": {
+      "agent": "正文含多Agent与单Agent工作流取舍、ReAct和思维链。",
+      "application": "正文含RAG embedding选型、检索不匹配和记忆系统。"
+    },
+    "classification_basis": "人工核对本轮实际可读正文；正式岗位、内容方向与作者身份独立判断，聚合页推测不当正式岗位。",
+    "summary": "从关键词系统、缓存与Go基础延伸到Agent/RAG；普通服务部署题不据此硬标AI平台，日期未知不入榜。",
+    "tags": [
+      "loop",
+      "rag",
+      "memory",
+      "systems"
+    ],
+    "topic_ids": [
+      "loop",
+      "rag",
+      "memory",
+      "systems"
+    ],
+    "discovered_at": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": null,
+    "date_evidence": "原帖仅显示月日，年份未确认；不按抓取时间推断。",
+    "date_source_url": "https://www.nowcoder.com/feed/main/detail/c25660323b9b4e30901a5d6914a2ac95",
+    "source_type": "面经题目整理（亲历未确认）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct"
+  },
+  {
+    "id": "weekly-20261209-008",
+    "company": "公司未注明",
+    "company_key": "未注明（脉脉AI测试整理）",
+    "title": "AI测试开发面经：公开题目整理",
+    "url": "https://maimai.cn/article/detail?efid=QKCb3TrBwA0LamtZuEMIwQ&fid=1922441013",
+    "original_url": "https://maimai.cn/article/detail?efid=QKCb3TrBwA0LamtZuEMIwQ&fid=1922441013",
+    "original_website": "脉脉",
+    "platform": "脉脉",
+    "role": "sdet",
+    "role_title": "AI测试开发（公开整理标题）",
+    "role_evidence": "公开文章标题明确AI测试开发，但作者为就业指导老师，不冒充其亲历岗位。",
+    "track": "evaluation",
+    "directions": [
+      "evaluation",
+      "application"
+    ],
+    "direction_evidence": {
+      "evaluation": "正文含幻觉测试、回答质量评估和Prompt测试。",
+      "application": "正文含ChatGPT类应用测试方案与RAG测试重点。"
+    },
+    "classification_basis": "人工核对本轮实际可读正文；正式岗位、内容方向与作者身份独立判断，聚合页推测不当正式岗位。",
+    "summary": "公开整理8类测试提问；公司未公开，只有07-31而年份未确认，故不入热门统计。",
+    "tags": [
+      "evaluation",
+      "rag",
+      "performance"
+    ],
+    "topic_ids": [
+      "evaluation",
+      "rag",
+      "performance"
+    ],
+    "discovered_at": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": null,
+    "date_evidence": "原帖仅显示月日，年份未确认；不按抓取时间推断。",
+    "date_source_url": "https://maimai.cn/article/detail?efid=QKCb3TrBwA0LamtZuEMIwQ&fid=1922441013",
+    "source_type": "二次整理",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "direct"
+  },
+  {
+    "id": "weekly-20261209-009",
+    "company": "公司未注明",
+    "company_key": "未注明（秋招Agent助手项目面试）",
+    "title": "测试相关面试：流水线与秋招Agent助手项目",
+    "url": "https://www.nowcoder.com/feed/main/detail/145ab28957e944549314dd12c3dcc93c",
+    "original_url": "https://www.nowcoder.com/feed/main/detail/145ab28957e944549314dd12c3dcc93c",
+    "original_website": "牛客",
+    "platform": "牛客",
+    "role": "unknown",
+    "role_title": "岗位未确认（测试相关面试）",
+    "role_evidence": "原帖正文只有测试工作与项目追问；作者个人资料和聚合页推测不当正式岗位。",
+    "track": "application",
+    "directions": [
+      "application",
+      "evaluation"
+    ],
+    "direction_evidence": {
+      "application": "正文问多平台秋招助手项目的实现与用户使用情况。",
+      "evaluation": "正文明确追问助手抓取岗位信息的正确率。"
+    },
+    "classification_basis": "人工核对本轮实际可读正文；正式岗位、内容方向与作者身份独立判断，聚合页推测不当正式岗位。",
+    "summary": "常规测试门禁与自动化框架题，辅以个人AI助手项目和数据正确率；不凭Agent名称断言自主执行机制。",
+    "tags": [
+      "evaluation"
+    ],
+    "topic_ids": [
+      "evaluation"
+    ],
+    "discovered_at": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "interview_date": null,
+    "published_at": null,
+    "coverage_date": "2026-12-06",
+    "date_evidence": "二次核验页标注的报道日期；原帖未独立显示年份，不回填原帖或面试日期。",
+    "date_source_url": "https://mianstack.com/interview/mj-nc-2026-2811/",
+    "source_type": "面经复盘（亲历未确认）",
+    "verification": "已读取原帖正文；经历真实性未独立证实",
+    "access_level": "body_read",
+    "relevance": "related",
+    "evidence_url": "https://mianstack.com/interview/mj-nc-2026-2811/"
   }
 ]

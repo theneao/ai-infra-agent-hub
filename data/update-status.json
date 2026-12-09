@@ -1,67 +1,66 @@
 {
-  "checked_at": "2026-12-05",
-  "added": 7,
+  "checked_at": "2026-12-09",
+  "added": 9,
   "failed_sources": [
     {
       "platform": "牛客",
-      "url": "https://www.nowcoder.com/discuss/955424955120812032",
-      "reason": "BenchMark原帖仅返回导航；仅收录二次页面公开预览。"
+      "url": "https://www.nowcoder.com/discuss/959131488123994112",
+      "reason": "RAG面试官记录原帖回读仅导航，仅按二次公开预览收录。"
+    },
+    {
+      "platform": "牛客",
+      "url": "https://www.nowcoder.com/feed/main/detail/00fa216bdbce4b32ae4f6a89dffe67c9",
+      "reason": "欢乐互娱原帖回读仅导航，仅按二次公开预览收录。"
     },
     {
       "platform": "面栈",
-      "url": "https://mianstack.com/interview/mj-nc-2026-0977/",
-      "reason": "B站测开二面页面访问错误，保留候选，不声称无新增。"
+      "url": "https://mianstack.com/interview/mj-nc-2026-3656/",
+      "reason": "AI开发实习条目反复访问错误，仅候选，不收录正文主题。"
     }
   ],
-  "notes": "宽搜AI开发/研发/后端/前端/全栈及测试/QA/SDET/评测，再依据正文分类。新增7篇，其中历史回补4篇、近期3篇；保留原27条人工标注。正式岗位未知不推测；原帖年份未知仅使用二次报道coverage_date。新增1个低star可视化精选；周三/周六不变。",
+  "notes": "新增9条：上次检查后3条、重叠窗口1条、历史回补3条、日期未知2条。原帖URL去重；2条日期未知不入榜。旧小红书Agent二面由亲历自述调整为亲历未确认；岗位unknown保持。恢复1条B站旧失败候选，潞晨旧候选正文已读但日期仍未知。13个学习库刷新，学习库搜索未新增重复或付费资料。",
   "metadata_refresh": {
     "enabled": true,
     "cron_utc": "17 1 * * 3,6",
     "first_run": "success"
   },
-  "total_interview_sources": 34,
+  "total_interview_sources": 43,
   "search_observations": [
     {
       "platform": "牛客",
       "status": "verified_additions",
-      "added": 6,
-      "detail": "新增6条牛客来源：4条原帖正文、1条原帖仅岗位说明而题目见二次正文、1条原帖仅导航而收录公开预览；可读范围分别标注。"
+      "added": 8,
+      "detail": "6篇首次读到原帖正文，2篇仅按二次公开预览；部分同一原帖后续回读仅导航，已标稳定性。"
     },
     {
       "platform": "小红书",
       "status": "no_verified_match",
       "added": 0,
-      "detail": "两引擎站点限定检索未获得可核验笔记；牛客上的小红书公司面经不计本平台来源。"
+      "detail": "两引擎站点限定搜索未得到可验证笔记；小红书公司面经不当本平台来源。"
     },
     {
       "platform": "脉脉",
-      "status": "no_verified_match",
-      "added": 0,
-      "detail": "站点限定搜索仅见无关页面，未获得匹配原帖。"
+      "status": "body_read_unknown_year",
+      "added": 1,
+      "detail": "公开AI测试题目整理正文可读；仅07-31，未知年份不入榜。"
     },
     {
       "platform": "知乎/B站/公众号/掘金/CSDN",
       "status": "no_verified_match",
       "added": 0,
-      "detail": "已轮换站点检索，结果主要指向其他平台转载，未核验这些平台的新原帖。"
+      "detail": "已轮换站点检索；命中教学营销稿、跨站索引或未得到可核验对应原帖，未冒充实际面经。"
     },
     {
-      "platform": "一亩三分地/Reddit/个人博客",
-      "status": "candidates_only",
+      "platform": "一亩三分地/LeetCode Discuss/Reddit/个人博客",
+      "status": "no_verified_addition",
       "added": 0,
-      "detail": "检索到索引、求职准备讨论或窗口外条目；候选另列，不据搜索摘要标主题。"
-    },
-    {
-      "platform": "LeetCode Discuss",
-      "status": "verified_additions",
-      "added": 1,
-      "detail": "新增6月24日AI Engineer 2原帖；只有AI编程面试形式，内容方向unknown。"
+      "detail": "已补充检索，主要为准备提问、通用AI辅助面试或索引；没有新增核验到具体AI岗位题目的原帖。"
     },
     {
       "platform": "GitHub",
-      "status": "resource_added",
-      "added": 1,
-      "detail": "已读learning-sglang官方README，低star精选并明确计划章节；刷新全部13个项目真实元数据。"
+      "status": "metadata_refreshed",
+      "added": 0,
+      "detail": "学习库检索命中已收录zero-to-sglang等与付费课程；未重复添加。刷新13库真实star/pushed_at。"
     }
   ],
   "scheduled_search": {
@@ -72,116 +71,140 @@
       "SA"
     ],
     "approximate_hour": 8,
-    "next_scheduled_date": "2026-12-09"
+    "next_scheduled_date": "2026-12-12"
   },
-  "last_successful_check_at": "2026-12-05",
+  "last_successful_check_at": "2026-12-09",
   "search_window": {
-    "previous_check": "2026-12-03",
-    "overlap_start": "2026-11-26",
-    "window_end": "2026-12-05",
+    "previous_check": "2026-12-05",
+    "overlap_start": "2026-11-28",
+    "window_end": "2026-12-09",
     "historical_start": "2026-06-01"
   },
   "added_by_primary_direction": {
-    "agent": 3,
-    "infra": 2,
-    "evaluation": 1,
-    "unknown": 1
+    "model": 1,
+    "application": 5,
+    "unknown": 1,
+    "agent": 1,
+    "evaluation": 1
   },
   "added_by_direction": {
+    "infra": 0,
     "agent": 4,
-    "infra": 2,
-    "platform": 1,
-    "evaluation": 2,
+    "platform": 0,
+    "application": 7,
+    "model": 1,
+    "evaluation": 5,
+    "other": 0,
     "unknown": 1
   },
   "added_by_role": {
-    "development": 4,
-    "unknown": 2,
-    "sdet": 1
+    "development": 2,
+    "sdet": 4,
+    "evaluation": 0,
+    "unknown": 3
   },
   "search_engines": [
     "system1_search_query",
     "system2_search_query"
   ],
   "coverage": {
-    "known_companies": 15,
-    "unnamed_company_groups": 2,
+    "known_companies": 18,
+    "unnamed_company_groups": 5,
     "coverage_months": {
       "2026-06": 5,
       "2026-07": 3,
-      "2026-08": 3,
+      "2026-08": 4,
       "2026-09": 7,
       "2026-10": 2,
-      "2026-11": 8,
-      "2026-12": 3
+      "2026-11": 10,
+      "2026-12": 7
     },
-    "unknown_date_sources": 3
+    "unknown_date_sources": 5
   },
   "topic_changes": [
     {
       "topic_id": "evaluation",
-      "source_count": 13,
-      "delta": 1
-    },
-    {
-      "topic_id": "systems",
-      "source_count": 12,
+      "source_count": 17,
       "delta": 4
     },
     {
-      "topic_id": "memory",
-      "source_count": 11,
-      "delta": 1
+      "topic_id": "systems",
+      "source_count": 15,
+      "delta": 3
     },
     {
-      "topic_id": "tools",
-      "source_count": 11,
+      "topic_id": "memory",
+      "source_count": 13,
       "delta": 2
     },
     {
       "topic_id": "loop",
-      "source_count": 10,
+      "source_count": 12,
+      "delta": 2
+    },
+    {
+      "topic_id": "tools",
+      "source_count": 11,
+      "delta": 0
+    },
+    {
+      "topic_id": "reliability",
+      "source_count": 8,
       "delta": 2
     },
     {
       "topic_id": "test_automation",
-      "source_count": 7,
-      "delta": 1
-    },
-    {
-      "topic_id": "performance",
-      "source_count": 6,
-      "delta": 3
-    },
-    {
-      "topic_id": "reliability",
-      "source_count": 6,
-      "delta": 1
-    },
-    {
-      "topic_id": "debug",
-      "source_count": 4,
-      "delta": 1
-    },
-    {
-      "topic_id": "parallel",
-      "source_count": 4,
+      "source_count": 8,
       "delta": 1
     },
     {
       "topic_id": "rag",
+      "source_count": 7,
+      "delta": 3
+    },
+    {
+      "topic_id": "performance",
+      "source_count": 6,
+      "delta": 0
+    },
+    {
+      "topic_id": "debug",
+      "source_count": 5,
+      "delta": 1
+    },
+    {
+      "topic_id": "parallel",
       "source_count": 4,
       "delta": 0
     },
     {
       "topic_id": "kv",
       "source_count": 3,
-      "delta": 1
+      "delta": 0
     },
     {
       "topic_id": "correctness",
       "source_count": 2,
       "delta": 0
+    },
+    {
+      "topic_id": "model_training",
+      "source_count": 1,
+      "delta": 1
+    }
+  ],
+  "classification_reviews": [
+    {
+      "id": "weekly-20261205-002",
+      "changed": "亲历标记降为未确认；内容方向和手工主题保持。"
+    },
+    {
+      "id": "weekly-20261209-007",
+      "changed": "平台研发岗位按正文划为Agent/RAG；无年份不入榜。"
+    },
+    {
+      "id": "weekly-20261209-005",
+      "changed": "AI测试开发岗位内容不足细分，unknown；不凭工具使用判Agent。"
     }
   ]
 }

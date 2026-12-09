@@ -12,54 +12,54 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | 16,715 | 2026-12-05 | 读请求生命周期、调度与 KV 管理；实现一个最小实验。 |
-| [sgl-project/mini-sglang](https://github.com/sgl-project/mini-sglang) | 5,707 | 2026-12-05 | 结合 SGLang 理解简化服务引擎；与生产实现对照。 |
+| [GeeeekExplorer/nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | 16,763 | 2026-12-09 | 读请求生命周期、调度与 KV 管理；实现一个最小实验。 |
+| [sgl-project/mini-sglang](https://github.com/sgl-project/mini-sglang) | 5,727 | 2026-12-09 | 结合 SGLang 理解简化服务引擎；与生产实现对照。 |
 
 ### 系统课程
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | 2,449 | 2026-12-05 | 按中英双语课程从推理概念走到源码和贡献。 |
+| [datawhalechina/zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | 2,481 | 2026-12-09 | 按中英双语课程从推理概念走到源码和贡献。 |
 
 ### 生产框架
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,358 | 2026-12-05 | C/C++ 推理、量化和本地部署。 |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,236 | 2026-12-05 | 请求调度、分页 KV、前缀缓存、分布式执行。 |
-| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,425 | 2026-12-05 | 前缀复用、调度与多模态推理。 |
-| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | 15,202 | 2026-12-05 | GPU 推理优化、量化与部署。 |
-| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | 8,168 | 2026-12-05 | 模型压缩、部署与服务对比。 |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 138,297 | 2026-12-09 | C/C++ 推理、量化和本地部署。 |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 98,511 | 2026-12-09 | 请求调度、分页 KV、前缀缓存、分布式执行。 |
+| [sgl-project/sglang](https://github.com/sgl-project/sglang) | 39,583 | 2026-12-09 | 前缀复用、调度与多模态推理。 |
+| [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | 15,226 | 2026-12-09 | GPU 推理优化、量化与部署。 |
+| [InternLM/lmdeploy](https://github.com/InternLM/lmdeploy) | 8,171 | 2026-12-09 | 模型压缩、部署与服务对比。 |
 
 ### 底层组件
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [flashinfer-ai/flashinfer](https://github.com/flashinfer-ai/flashinfer) | 7,063 | 2026-12-05 | 从推理框架向注意力等 GPU kernel 下钻。 |
+| [flashinfer-ai/flashinfer](https://github.com/flashinfer-ai/flashinfer) | 7,080 | 2026-12-09 | 从推理框架向注意力等 GPU kernel 下钻。 |
 
 ### 分布式组件
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | 7,196 | 2026-12-05 | KV 传输、缓存与 PD 分离。 |
+| [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | 7,226 | 2026-12-09 | KV 传输、缓存与 PD 分离。 |
 
 ### 论文索引
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [xlite-dev/Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) | 5,574 | 2026-12-05 | 按注意力、量化、并行方向追论文与代码。 |
+| [xlite-dev/Awesome-LLM-Inference](https://github.com/xlite-dev/Awesome-LLM-Inference) | 5,622 | 2026-12-09 | 按注意力、量化、并行方向追论文与代码。 |
 
 ### 面试学习库
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [Zchary1106/agent-interview-hub](https://github.com/Zchary1106/agent-interview-hub) | 1,069 | 2026-12-05 | 作为线索入口，面经真实性仍需回查原始来源。 |
+| [Zchary1106/agent-interview-hub](https://github.com/Zchary1106/agent-interview-hub) | 1,097 | 2026-12-09 | 作为线索入口，面经真实性仍需回查原始来源。 |
 
 ### 精选补充
 
 | 项目 | Star | 核验日期 | 学什么 |
 | --- | ---: | --- | --- |
-| [WilsonZheng0327/learning-sglang](https://github.com/WilsonZheng0327/learning-sglang) | 29 | 2026-12-05 | 低star精选：用逐步可视化理解KV、调度与前缀缓存；已上线基础与单卡章节，多卡/PD章节仍计划中。 |
+| [WilsonZheng0327/learning-sglang](https://github.com/WilsonZheng0327/learning-sglang) | 30 | 2026-12-09 | 低star精选：用逐步可视化理解KV、调度与前缀缓存；已上线基础与单卡章节，多卡/PD章节仍计划中。 |
 
 ## 最近发现的面经
 
@@ -86,12 +86,12 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 潞晨科技 | AI平台研发工程师（Backend, MLOps）（直接相关） | Agent、AI 应用 / RAG；正文含多Agent与单Agent工作流取舍、ReAct和思维链。；正文含RAG embedding选型、检索不匹配和记忆系统。 | AI平台研发工程师（Backend, MLOps）一面技术面经 | [原帖](https://www.nowcoder.com/feed/main/detail/c25660323b9b4e30901a5d6914a2ac95) | 牛客 | 未确认 | 2026-12-09 | 面经题目整理（亲历未确认）；已读取原帖正文；经历真实性未独立证实 | 从关键词系统、缓存与Go基础延伸到Agent/RAG；普通服务部署题不据此硬标AI平台，日期未知不入榜。 |
+| 欢乐互娱 | AI应用后端开发（直接相关） | AI 应用 / RAG、Agent；公开预览含视频素材生成管线和RAG局限。；公开预览含上下文压缩、工具调用前失败和任务恢复。 | 12月首面速通成功（AI应用后端开发） | [原帖](https://www.nowcoder.com/feed/main/detail/00fa216bdbce4b32ae4f6a89dffe67c9) | 牛客 | 未确认 | 2026-12-09 | 二次整理；仅读取二次页面公开预览；原帖读取不稳定，不包含登录后题目；[核验页](https://mianstack.com/interview/mj-nc-2026-2654/) | AI应用后端项目追问，集中在流式中断、持久化与工具调用之间的失败边界；作者回答不当标准答案。 |
 | 字节跳动 | AI应用开发（直接相关） | Agent；正文追问Agent项目、Skill使用及Harness。 | 字节AI应用开发一面 | [原帖](https://www.nowcoder.com/feed/main/detail/69d8aa465048412e9d16d2765aecbcba) | 牛客 | 未确认 | 2026-12-05 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://finsight.work/articles/details/659) | Agent项目、AI Coding交付质量与成本，兼有线程池和高并发编码基础。 |
 | 字节跳动 | 开发（按原帖标题）（直接相关） | Agent、AI 平台 / MLOps；执行循环、Harness、沙箱与后端系统，涉及Agent运行平台。 | 字节跳动 AI Agent研发工程师｜AI算力基础设施 27秋招面经 | [原帖](https://api-cdn.nowcoder.com/discuss/930155293864914944) | 牛客 | 2026-09-17 | 2026-12-02 | 亲历分享（作者自述）；已读取原帖；经历真实性未独立证实 | 将 Agent 运行机制与后端基础串联，适合 Infra 与 Agent 交叉方向。 |
 | 阿里巴巴 | 开发（按原帖标题）（直接相关） | Agent、AI 应用 / RAG；记忆、工具调用和RAG容错，涉及智能体应用工程。 | 阿里面经-阿里AI Agent开发岗面经-01 | [原帖](https://www.nowcoder.com/discuss/923739430513299456) | 牛客 | 2026-08-17 | 2026-12-02 | 二次汇总；已读取汇总正文；日期为其中一场自报面试日期，非帖子发布日期 | 汇总不同场次，覆盖检索、记忆、工具可靠性和效果评估。 |
 | 长鑫存储 | Agent开发（直接相关） | Agent；二次页面讨论多智能体协调、任务切分、重新规划和故障恢复。 | 长鑫存储-agent开发面经 | [原帖](https://www.nowcoder.com/feed/main/detail/9d70e1b461fc481dba8f7d6875577d95) | 牛客 | 未确认 | 2026-12-02 | 二次整理；已读取二次整理；原帖未能稳定返回正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-0690/) | 二次页面讨论多智能体协调、任务切分、重新规划和故障恢复。 |
-| 字节跳动 | Agent开发（直接相关） | Agent；项目重构、上下文压缩、企业级可用性及日志分析。 | 字节Agent全三轮面经 | [原帖](https://www.nowcoder.com/feed/main/detail/b4fb3bee56134c3d9bcde6a3166a1711) | 牛客 | 未确认 | 2026-12-02 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实 | 项目重构、上下文压缩、企业级可用性及日志分析。 |
-| 快手 | AI应用 / Agent开发（直接相关） | Agent；只依据公开预览：代码质量、工具缓存、长期偏好与隐私保护。 | 快手 - AI 应用开发 / Agent 开发（一面） | [原帖](https://www.nowcoder.com/discuss/925163549431742464) | 牛客 | 未确认 | 2026-12-02 | 亲历分享（作者自述）；仅读取公开预览；全文受限；经历真实性未独立证实 | 只依据公开预览：代码质量、工具缓存、长期偏好与隐私保护。 |
 
 ### Agent 测开 / 测试 / 测评
 
@@ -108,8 +108,10 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 公司未注明 | AI应用岗（岗位类型未确认）（直接相关） | AI 应用 / RAG、Agent、AI 评测 / 数据质量；可读预览讨论父子分块、BM25与向量混合召回、RRF和重排。；可读预览讨论LangGraph并行分支、状态合并和补搜循环。；可读预览追问nDCG基线、相对提升与百分点，以及指标和报告质量的关系。 | 985本科港大硕士，RAG项目面试记录 | [原帖](https://www.nowcoder.com/discuss/959131488123994112) | 牛客 | 未确认 | 2026-12-09 | 面试官自述（公开预览）；仅读取二次页面公开预览；原帖读取不稳定，不包含登录后题目；[核验页](https://mianstack.com/interview/mj-nc-2026-2810/) | 面试官视角复盘检索系统，强调区分搜索失败与无结果、说明实验基线和提升口径；公开预览之外未读取。 |
+| 蔚来 | 岗位未确认（大模型方向）（直接相关） | 模型训练 / 算法、Agent、AI 评测 / 数据质量；正文问CPT/SFT、损失优化、PPO Critic及GAE。；正文问DeepResearch运行机制和上下文压缩的信息保真。；正文问数据特征有效性、模型达标与能力遗忘，以及embedding代码理解验证。 | 蔚来大模型一面面经 | [原帖](https://www.nowcoder.com/feed/main/detail/e6c95924aefe4d85bcb32c4d6fefa8fd) | 牛客 | 未确认 | 2026-12-09 | 面经题目整理（亲历未确认）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-2805/) | 训练目标与奖励估计、能力验证，兼及研究型Agent与上下文压缩；未确认发帖人亲历。 |
 | 公司未注明 | 岗位未确认（测试相关面试）（直接相关） | Agent、AI 平台 / MLOps、AI 评测 / 数据质量；正文询问业务Agent的沙盒执行、测试与典型bad case。；正文询问代码执行位置和沙盒隔离。；正文直接询问Agent性能测试、安全测试与线上吞吐。 | 上海国企（公司未注明） | [原帖](https://www.nowcoder.com/discuss/952323301043466240) | 牛客 | 未确认 | 2026-12-05 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-2472/) | Agent执行隔离、性能与安全测试、bad case及通用自动化基础；公司和正式岗位未公开。 |
-| 小红书 | 岗位未确认（Agent方向二面）（直接相关） | Agent；正文讨论ReAct、Workflow、长期记忆的冲突、召回和写入。 | 小红书Agent二面 | [原帖](https://www.nowcoder.com/feed/main/detail/1ecc830387e1424c89b41fb131bdc267) | 牛客 | 未确认 | 2026-12-05 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-2661/) | Agent工作流边界、记忆分层与冲突处理，以及产物信息如何进入上下文。 |
+| 小红书 | 岗位未确认（Agent方向二面）（直接相关） | Agent；正文讨论ReAct、Workflow、长期记忆的冲突、召回和写入。 | 小红书Agent二面 | [原帖](https://www.nowcoder.com/feed/main/detail/1ecc830387e1424c89b41fb131bdc267) | 牛客 | 未确认 | 2026-12-05 | 面经题目整理（亲历未确认）；上轮读取过原帖正文；本轮回读仅返回导航，二次核验页明确亲历来源未确认。；[核验页](https://mianstack.com/interview/mj-nc-2026-2661/) | Agent工作流边界、记忆分层与冲突处理，以及产物信息如何进入上下文。 |
 | 小红书 | 增长方向（正式岗位未注明）（相关参考） | Agent、AI 评测 / 数据质量；Harness与ReAct为已读主题；评测仅是反问提及的可能工作，正式岗位仍未知。 | 小红书 增长方向一+二面面经 | [原帖](https://www.nowcoder.com/feed/main/detail/b9761e83c4c142c2a3bba57b545df113) | 牛客 | 未确认 | 2026-12-02 | 二次整理；已读取二次整理；原帖未能稳定返回正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-0689/) | 公开整理提到运行循环及可能的 Agent 评测工作；不能据此认定正式测开岗位。 |
 
 ### AI 平台 / MLOps 开发
@@ -128,16 +130,27 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 | 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 潞晨科技 | AI平台研发工程师（Backend, MLOps）（直接相关） | Agent、AI 应用 / RAG；正文含多Agent与单Agent工作流取舍、ReAct和思维链。；正文含RAG embedding选型、检索不匹配和记忆系统。 | AI平台研发工程师（Backend, MLOps）一面技术面经 | [原帖](https://www.nowcoder.com/feed/main/detail/c25660323b9b4e30901a5d6914a2ac95) | 牛客 | 未确认 | 2026-12-09 | 面经题目整理（亲历未确认）；已读取原帖正文；经历真实性未独立证实 | 从关键词系统、缓存与Go基础延伸到Agent/RAG；普通服务部署题不据此硬标AI平台，日期未知不入榜。 |
+| 欢乐互娱 | AI应用后端开发（直接相关） | AI 应用 / RAG、Agent；公开预览含视频素材生成管线和RAG局限。；公开预览含上下文压缩、工具调用前失败和任务恢复。 | 12月首面速通成功（AI应用后端开发） | [原帖](https://www.nowcoder.com/feed/main/detail/00fa216bdbce4b32ae4f6a89dffe67c9) | 牛客 | 未确认 | 2026-12-09 | 二次整理；仅读取二次页面公开预览；原帖读取不稳定，不包含登录后题目；[核验页](https://mianstack.com/interview/mj-nc-2026-2654/) | AI应用后端项目追问，集中在流式中断、持久化与工具调用之间的失败边界；作者回答不当标准答案。 |
 | 阿里巴巴 | 开发（按原帖标题）（直接相关） | Agent、AI 应用 / RAG；记忆、工具调用和RAG容错，涉及智能体应用工程。 | 阿里面经-阿里AI Agent开发岗面经-01 | [原帖](https://www.nowcoder.com/discuss/923739430513299456) | 牛客 | 2026-08-17 | 2026-12-02 | 二次汇总；已读取汇总正文；日期为其中一场自报面试日期，非帖子发布日期 | 汇总不同场次，覆盖检索、记忆、工具可靠性和效果评估。 |
 
 ### AI 应用 / RAG 测开 / 测试 / 测评
 
 | 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 公司未注明 | AI测试开发（公开整理标题）（直接相关） | AI 评测 / 数据质量、AI 应用 / RAG；正文含幻觉测试、回答质量评估和Prompt测试。；正文含ChatGPT类应用测试方案与RAG测试重点。 | AI测试开发面经：公开题目整理 | [原帖](https://maimai.cn/article/detail?efid=QKCb3TrBwA0LamtZuEMIwQ&fid=1922441013) | 脉脉 | 未确认 | 2026-12-09 | 二次整理；已读取原帖正文；经历真实性未独立证实 | 公开整理8类测试提问；公司未公开，只有07-31而年份未确认，故不入热门统计。 |
+| 哔哩哔哩 | 测试开发实习（相关参考） | AI 应用 / RAG；已读正文含RAG项目文档解析、分块、存储检索和生成链路；其余为通用测试基础。 | B站测试开发实习二面面经｜45分钟真实复盘 | [原帖](https://www.nowcoder.com/discuss/950351127407587328) | 牛客 | 未确认 | 2026-12-09 | 亲历分享（作者自述）；本轮首次读取原帖正文，后续回读仅返回导航；题目以已读正文为准，经历真实性未独立证实。；[核验页](https://mianstack.com/interview/mj-nc-2026-0977/) | 测试实习面试中的RAG项目深挖，以及编码、网络和优惠券测试；相关参考，不宣称AI测试专岗。 |
+| 深信服 | AI测开（直接相关） | AI 应用 / RAG、AI 评测 / 数据质量；正文讨论用大模型生成测试用例及模型在系统中的职责。；正文追问互斥/依赖因子约束、非法组合过滤后的覆盖缺失与完整覆盖验证。 | 深信服二面（AI测开） | [原帖](https://www.nowcoder.com/feed/main/detail/62f4bd9e4b3c4d1d9af38612df8be4da) | 牛客 | 未确认 | 2026-12-09 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-1003/) | 约束组合与覆盖策略是重点，不因用到大模型就认定为Agent或Infra；11/9年份未独立确认。 |
 | 深信服 | AI测开（作者自述可能调剂）（直接相关） | AI 应用 / RAG、模型训练 / 算法、Agent；二次正文涉及模型与脚本分工、pytest、LoRA和Agent框架比较；岗位调剂仅为作者推测。 | 深信服一面 | [原帖](https://www.nowcoder.com/feed/main/detail/775c99d85e3a42d29e055a5cc29d28aa) | 牛客 | 未确认 | 2026-12-03 | 二次整理；已读取二次正文，原帖本次未返回正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-0993/) | 二次正文涉及模型与脚本分工、pytest、LoRA和Agent框架比较；岗位调剂仅为作者推测。 |
 | 字节跳动 | AI测开（直接相关） | AI 评测 / 数据质量、AI 应用 / RAG；正文涉及表格与文档评测、Judge迭代、异步恢复和视频测试；未据此认定Infra岗。 | 字节AI测开 | [原帖](https://www.nowcoder.com/feed/main/detail/06f03441a8e0402a8e15a326262b7803) | 牛客 | 未确认 | 2026-12-03 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-0190/) | 正文涉及表格与文档评测、Judge迭代、异步恢复和视频测试；未据此认定Infra岗。 |
 | 字节跳动 | Agent评测（数据中台）（直接相关） | AI 应用 / RAG；正文重点为AI生成接口测试、UI自动化及存量回归；岗位标题保留Agent评测，不据标题推定Agent运行时。 | 0825字节秋招一面agent评测——数据中台 | [原帖](https://www.nowcoder.com/feed/main/detail/698fca814c1a486d951a4dd447087f30) | 牛客 | 未确认 | 2026-12-02 | 亲历分享（作者自述）；已读取原帖；经历真实性未独立证实；原帖标题为评测，作者资料显示测试开发；正式岗位名称未明确，不能仅据作者资料定岗。 | 追问 AI 生成用例与接口信息的衔接、存量系统回归及自动化框架。 |
-| 字节跳动 | 大模型测试开发（直接相关） | AI 应用 / RAG、AI 评测 / 数据质量；正文为文档上下文、技能、评测集和压测流程，未证明推理框架底层职责。 | 6.10字节跳动大模型测试开发-抖音部门面经 | [原帖](https://www.nowcoder.com/feed/main/detail/2c4699862ce44f2caa1df7ffd02d2498) | 牛客 | 未确认 | 2026-12-02 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实 | 模型测试面试追问压测流程、上下文及技能设计、评测集。 |
+
+### AI 应用 / RAG 岗位未确认
+
+| 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 公司未注明 | 岗位未确认（测试相关面试）（相关参考） | AI 应用 / RAG、AI 评测 / 数据质量；正文问多平台秋招助手项目的实现与用户使用情况。；正文明确追问助手抓取岗位信息的正确率。 | 测试相关面试：流水线与秋招Agent助手项目 | [原帖](https://www.nowcoder.com/feed/main/detail/145ab28957e944549314dd12c3dcc93c) | 牛客 | 未确认 | 2026-12-09 | 面经复盘（亲历未确认）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-2811/) | 常规测试门禁与自动化框架题，辅以个人AI助手项目和数据正确率；不凭Agent名称断言自主执行机制。 |
+| 公司未注明 | AI应用岗（岗位类型未确认）（直接相关） | AI 应用 / RAG、Agent、AI 评测 / 数据质量；可读预览讨论父子分块、BM25与向量混合召回、RRF和重排。；可读预览讨论LangGraph并行分支、状态合并和补搜循环。；可读预览追问nDCG基线、相对提升与百分点，以及指标和报告质量的关系。 | 985本科港大硕士，RAG项目面试记录 | [原帖](https://www.nowcoder.com/discuss/959131488123994112) | 牛客 | 未确认 | 2026-12-09 | 面试官自述（公开预览）；仅读取二次页面公开预览；原帖读取不稳定，不包含登录后题目；[核验页](https://mianstack.com/interview/mj-nc-2026-2810/) | 面试官视角复盘检索系统，强调区分搜索失败与无结果、说明实验基线和提升口径；公开预览之外未读取。 |
 
 ### 模型训练 / 算法 开发
 
@@ -151,21 +164,30 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 深信服 | AI测开（作者自述可能调剂）（直接相关） | AI 应用 / RAG、模型训练 / 算法、Agent；二次正文涉及模型与脚本分工、pytest、LoRA和Agent框架比较；岗位调剂仅为作者推测。 | 深信服一面 | [原帖](https://www.nowcoder.com/feed/main/detail/775c99d85e3a42d29e055a5cc29d28aa) | 牛客 | 未确认 | 2026-12-03 | 二次整理；已读取二次正文，原帖本次未返回正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-0993/) | 二次正文涉及模型与脚本分工、pytest、LoRA和Agent框架比较；岗位调剂仅为作者推测。 |
 
+### 模型训练 / 算法 岗位未确认
+
+| 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 蔚来 | 岗位未确认（大模型方向）（直接相关） | 模型训练 / 算法、Agent、AI 评测 / 数据质量；正文问CPT/SFT、损失优化、PPO Critic及GAE。；正文问DeepResearch运行机制和上下文压缩的信息保真。；正文问数据特征有效性、模型达标与能力遗忘，以及embedding代码理解验证。 | 蔚来大模型一面面经 | [原帖](https://www.nowcoder.com/feed/main/detail/e6c95924aefe4d85bcb32c4d6fefa8fd) | 牛客 | 未确认 | 2026-12-09 | 面经题目整理（亲历未确认）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-2805/) | 训练目标与奖励估计、能力验证，兼及研究型Agent与上下文压缩；未确认发帖人亲历。 |
+
 ### AI 评测 / 数据质量 测开 / 测试 / 测评
 
 | 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 公司未注明 | AI测试开发（公开整理标题）（直接相关） | AI 评测 / 数据质量、AI 应用 / RAG；正文含幻觉测试、回答质量评估和Prompt测试。；正文含ChatGPT类应用测试方案与RAG测试重点。 | AI测试开发面经：公开题目整理 | [原帖](https://maimai.cn/article/detail?efid=QKCb3TrBwA0LamtZuEMIwQ&fid=1922441013) | 脉脉 | 未确认 | 2026-12-09 | 二次整理；已读取原帖正文；经历真实性未独立证实 | 公开整理8类测试提问；公司未公开，只有07-31而年份未确认，故不入热门统计。 |
+| 深信服 | AI测开（直接相关） | AI 应用 / RAG、AI 评测 / 数据质量；正文讨论用大模型生成测试用例及模型在系统中的职责。；正文追问互斥/依赖因子约束、非法组合过滤后的覆盖缺失与完整覆盖验证。 | 深信服二面（AI测开） | [原帖](https://www.nowcoder.com/feed/main/detail/62f4bd9e4b3c4d1d9af38612df8be4da) | 牛客 | 未确认 | 2026-12-09 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-1003/) | 约束组合与覆盖策略是重点，不因用到大模型就认定为Agent或Infra；11/9年份未独立确认。 |
 | 公司未注明 | 测试（直接相关） | AI 评测 / 数据质量、Agent；公开预览包含Agent评测项目、case设计与评测维度。；公开预览包含A2A、MCP、Skill与工具调用关系。 | BenchMark服务初创公司测试面经 | [原帖](https://www.nowcoder.com/discuss/955424955120812032) | 牛客 | 未确认 | 2026-12-05 | 二次整理；仅读取二次页面公开预览，原帖未返回正文；不包含登录后的题目；[核验页](https://mianstack.com/interview/mj-nc-2026-2506/) | 只核对公开预览中的评测维度与工具协议问题；原帖返回导航，未读取受限余文。 |
 | 字节跳动 | AI测开（直接相关） | AI 评测 / 数据质量、AI 应用 / RAG；正文涉及表格与文档评测、Judge迭代、异步恢复和视频测试；未据此认定Infra岗。 | 字节AI测开 | [原帖](https://www.nowcoder.com/feed/main/detail/06f03441a8e0402a8e15a326262b7803) | 牛客 | 未确认 | 2026-12-03 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-0190/) | 正文涉及表格与文档评测、Judge迭代、异步恢复和视频测试；未据此认定Infra岗。 |
 | 字节跳动 | Agent测评（直接相关） | Agent、AI 评测 / 数据质量；技能路由与Agent测试集设计。 | 字节agent测评一面（data） | [原帖](https://www.nowcoder.com/feed/main/detail/c591854483f64b269d471ef7da1a7130) | 牛客 | 未确认 | 2026-12-02 | 亲历分享（作者自述）；已读取原帖；经历真实性未独立证实；原帖只展示月日；不沿用聚合站推断的年份。 | 关注 Agent 及技能路由的测试集设计，并考查检索链路和基础知识。 |
 | 阶跃星辰 | AI评测算法（非测试开发专岗）（相关参考） | AI 评测 / 数据质量、Agent；评测反馈与数据质量闭环，现场读Harness上下文压缩。 | StepFun（阶跃星辰） AI 评测算法 二面 | [原帖](https://www.nowcoder.com/discuss/950775887815770112) | 牛客 | 未确认 | 2026-12-02 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-2428/) | 涉及评测反馈与数据质量闭环，并现场阅读上下文压缩实现。 |
-| 字节跳动 | 大模型测开（直接相关） | Agent、AI 评测 / 数据质量；Coze技能功能评测集设计。 | 6.16字节测开大模型面经 3面 | [原帖](https://www.nowcoder.com/feed/main/detail/5d31bf4d22b841ac99bde746ef3b5e6f) | 牛客 | 未确认 | 2026-12-02 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实 | 围绕实习项目展开，核心场景是设计 Coze 技能评测集。 |
-| 字节跳动 | 大模型测试开发（直接相关） | AI 应用 / RAG、AI 评测 / 数据质量；正文为文档上下文、技能、评测集和压测流程，未证明推理框架底层职责。 | 6.10字节跳动大模型测试开发-抖音部门面经 | [原帖](https://www.nowcoder.com/feed/main/detail/2c4699862ce44f2caa1df7ffd02d2498) | 牛客 | 未确认 | 2026-12-02 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实 | 模型测试面试追问压测流程、上下文及技能设计、评测集。 |
 
 ### AI 评测 / 数据质量 岗位未确认
 
 | 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 公司未注明 | 岗位未确认（测试相关面试）（相关参考） | AI 应用 / RAG、AI 评测 / 数据质量；正文问多平台秋招助手项目的实现与用户使用情况。；正文明确追问助手抓取岗位信息的正确率。 | 测试相关面试：流水线与秋招Agent助手项目 | [原帖](https://www.nowcoder.com/feed/main/detail/145ab28957e944549314dd12c3dcc93c) | 牛客 | 未确认 | 2026-12-09 | 面经复盘（亲历未确认）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-2811/) | 常规测试门禁与自动化框架题，辅以个人AI助手项目和数据正确率；不凭Agent名称断言自主执行机制。 |
+| 公司未注明 | AI应用岗（岗位类型未确认）（直接相关） | AI 应用 / RAG、Agent、AI 评测 / 数据质量；可读预览讨论父子分块、BM25与向量混合召回、RRF和重排。；可读预览讨论LangGraph并行分支、状态合并和补搜循环。；可读预览追问nDCG基线、相对提升与百分点，以及指标和报告质量的关系。 | 985本科港大硕士，RAG项目面试记录 | [原帖](https://www.nowcoder.com/discuss/959131488123994112) | 牛客 | 未确认 | 2026-12-09 | 面试官自述（公开预览）；仅读取二次页面公开预览；原帖读取不稳定，不包含登录后题目；[核验页](https://mianstack.com/interview/mj-nc-2026-2810/) | 面试官视角复盘检索系统，强调区分搜索失败与无结果、说明实验基线和提升口径；公开预览之外未读取。 |
+| 蔚来 | 岗位未确认（大模型方向）（直接相关） | 模型训练 / 算法、Agent、AI 评测 / 数据质量；正文问CPT/SFT、损失优化、PPO Critic及GAE。；正文问DeepResearch运行机制和上下文压缩的信息保真。；正文问数据特征有效性、模型达标与能力遗忘，以及embedding代码理解验证。 | 蔚来大模型一面面经 | [原帖](https://www.nowcoder.com/feed/main/detail/e6c95924aefe4d85bcb32c4d6fefa8fd) | 牛客 | 未确认 | 2026-12-09 | 面经题目整理（亲历未确认）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-2805/) | 训练目标与奖励估计、能力验证，兼及研究型Agent与上下文压缩；未确认发帖人亲历。 |
 | 公司未注明 | 岗位未确认（测试相关面试）（直接相关） | Agent、AI 平台 / MLOps、AI 评测 / 数据质量；正文询问业务Agent的沙盒执行、测试与典型bad case。；正文询问代码执行位置和沙盒隔离。；正文直接询问Agent性能测试、安全测试与线上吞吐。 | 上海国企（公司未注明） | [原帖](https://www.nowcoder.com/discuss/952323301043466240) | 牛客 | 未确认 | 2026-12-05 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-2472/) | Agent执行隔离、性能与安全测试、bad case及通用自动化基础；公司和正式岗位未公开。 |
 | 小红书 | 增长方向（正式岗位未注明）（相关参考） | Agent、AI 评测 / 数据质量；Harness与ReAct为已读主题；评测仅是反问提及的可能工作，正式岗位仍未知。 | 小红书 增长方向一+二面面经 | [原帖](https://www.nowcoder.com/feed/main/detail/b9761e83c4c142c2a3bba57b545df113) | 牛客 | 未确认 | 2026-12-02 | 二次整理；已读取二次整理；原帖未能稳定返回正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-0689/) | 公开整理提到运行循环及可能的 Agent 评测工作；不能据此认定正式测开岗位。 |
 
@@ -176,17 +198,23 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 | Flipkart | AI Engineer 2（直接相关） | AI 相关 / 待细分；正文仅描述AI辅助编程面试流程和运行交付要求，缺少岗位工作内容，不据此认定Agent或Infra。 | Flipkart AI Engineer 2 | [原帖](https://leetcode.com/discuss/post/8355108/flipkart-ai-engineer-2-by-anonymous_user-x10n/) | LeetCode Discuss | 未确认 | 2026-12-05 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实 | AI工程岗位亲历自述，一小时使用编程助手完成并运行方案；未披露具体业务题目，不标注猜测主题。 |
 | 去哪儿 | AI应用开发（相关参考） | AI 相关 / 待细分；AI应用岗位身份明确，公开预览仅见Java、网络、数据库和上传系统设计；不将通用平台题直接标为AI平台或Infra。 | 去哪儿AI面-AI应用开发 | [原帖](https://www.nowcoder.com/feed/main/detail/ff2d5610bc5147b5b05e22602cb6f4bd) | 牛客 | 未确认 | 2026-12-03 | 二次整理；仅二次页面公开预览，原帖本次未返回正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-0183/) | AI应用岗位身份明确，公开预览仅见Java、网络、数据库和上传系统设计；不将通用平台题直接标为AI平台或Infra。 |
 
+### AI 相关 / 待细分 测开 / 测试 / 测评
+
+| 公司 | 岗位 | 内容方向 / 依据 | 标题 | 原帖地址 | 来源网站 | 面试日期 | 发现日期 | 核验与类型 | 主题摘要 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 智书企飞 | AI测试开发工程师（直接相关） | AI 相关 / 待细分；AI岗位明确，但正文主要为合同审批测试、自动化、测试流程和网络基础；AI仅问辅助工具使用，缺少方向机制证据。 | 智书企飞测开 面经 | [原帖](https://www.nowcoder.com/feed/main/detail/869558c111a3428b8ff77581d023f8ff) | 牛客 | 2026-08-11 | 2026-12-09 | 亲历分享（作者自述）；已读取原帖正文；经历真实性未独立证实；[核验页](https://mianstack.com/interview/mj-nc-2026-0911/) | 一文记录8月11/13/14日三轮，按首场日期归档；正式AI测开岗位，具体内容方向待细分。 |
+
 
 ## 热门主题摘要
 
 | 热门主题（编辑归纳） | 来源篇数 | 亲历自述篇数 | 其他/整理篇数 | 公开预览篇数 | 复习问题 |
 | --- | ---: | ---: | ---: | ---: | --- |
-| 评测集、质量指标与评测闭环 | 13 | 8 | 5 | 1 | 如何建立能发现真实业务失败的 LLM / Agent 评测体系？ |
-| 语言、操作系统、网络与编码基础 | 12 | 9 | 3 | 1 | 如何把语言、并发、网络与算法基础落到项目排查和实现？ |
-| 记忆、上下文与压缩 | 11 | 7 | 4 | 1 | 怎样管理长任务上下文，避免压缩丢失重要信息？ |
+| 评测集、质量指标与评测闭环 | 17 | 9 | 8 | 2 | 如何建立能发现真实业务失败的 LLM / Agent 评测体系？ |
+| 语言、操作系统、网络与编码基础 | 15 | 11 | 4 | 2 | 如何把语言、并发、网络与算法基础落到项目排查和实现？ |
+| 记忆、上下文与压缩 | 13 | 6 | 7 | 2 | 怎样管理长任务上下文，避免压缩丢失重要信息？ |
+| Agent Loop、ReAct 与 Harness | 12 | 5 | 7 | 1 | 设计最小 Agent 执行循环，并说明它与固定工作流的边界。 |
 | 工具调用、MCP 与 Skill | 11 | 7 | 4 | 2 | 如何保证工具选对、参数合法、路由可靠？ |
-| Agent Loop、ReAct 与 Harness | 10 | 6 | 4 | 0 | 设计最小 Agent 执行循环，并说明它与固定工作流的边界。 |
-| AI 生成测试与自动化可信度 | 7 | 6 | 1 | 1 | 怎样判断 AI 写出的用例与脚本真的测到了正确接口和行为？ |
+| Agent 工程可靠性与隐私 | 8 | 4 | 4 | 3 | 如何让 Agent 在并发、长任务和部分失败下可靠运行？ |
 
 
 ## 更新方式

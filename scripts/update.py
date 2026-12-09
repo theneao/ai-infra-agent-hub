@@ -5,7 +5,7 @@ import os
 from datetime import datetime
 from collections import Counter
 from pathlib import Path
-from urllib.parse import urlsplit, urlunsplit
+from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,7 +19,15 @@ def clean_url(url):
     u = urlsplit(url)
     if u.scheme != 'https' or not u.netloc:
         raise ValueError('Expected HTTPS source URL')
-    return urlunsplit((u.scheme, u.netloc.lower(), u.path.rstrip('/'), '', ''))
+    # Preserve article identity parameters; only remove known tracking fields.
+    params = parse_qsl(u.query, keep_blank_values=True)
+    if u.netloc.lower() == 'maimai.cn' and u.path == '/article/detail':
+        params = [(k, v) for k, v in params if k == 'fid']
+    else:
+        tracking = {'sourcessr', 'entrancetype_var', 'spm', 'from', 'source'}
+        params = [(k, v) for k, v in params
+                  if k.lower() not in tracking and not k.lower().startswith('utm_')]
+    return urlunsplit((u.scheme, u.netloc.lower(), u.path.rstrip('/'), urlencode(sorted(params)), ''))
 def cell(value):
     return str(value or '未确认').replace('|', '\\|').replace('\n', ' ')
 def role_group(item):

@@ -1,7 +1,7 @@
 [
   {
     "topic_id": "evaluation",
-    "source_count": 13,
+    "source_count": 17,
     "source_ids": [
       "seed-003",
       "sdet-20261202-002",
@@ -15,12 +15,16 @@
       "backfill-20261202-015",
       "broad-20261203-001",
       "broad-20261203-002",
-      "weekly-20261205-006"
+      "weekly-20261205-006",
+      "weekly-20261209-001",
+      "weekly-20261209-002",
+      "weekly-20261209-004",
+      "weekly-20261209-009"
     ]
   },
   {
     "topic_id": "systems",
-    "source_count": 12,
+    "source_count": 15,
     "source_ids": [
       "seed-004",
       "sdet-20261202-002",
@@ -33,12 +37,15 @@
       "weekly-20261205-001",
       "weekly-20261205-003",
       "weekly-20261205-004",
-      "weekly-20261205-005"
+      "weekly-20261205-005",
+      "weekly-20261209-002",
+      "weekly-20261209-005",
+      "weekly-20261209-006"
     ]
   },
   {
     "topic_id": "memory",
-    "source_count": 11,
+    "source_count": 13,
     "source_ids": [
       "seed-003",
       "seed-004",
@@ -50,7 +57,27 @@
       "backfill-20261202-012",
       "backfill-20261202-013",
       "backfill-20261202-015",
-      "weekly-20261205-002"
+      "weekly-20261205-002",
+      "weekly-20261209-001",
+      "weekly-20261209-003"
+    ]
+  },
+  {
+    "topic_id": "loop",
+    "source_count": 12,
+    "source_ids": [
+      "seed-004",
+      "backfill-20261202-004",
+      "backfill-20261202-006",
+      "backfill-20261202-007",
+      "backfill-20261202-011",
+      "backfill-20261202-012",
+      "backfill-20261202-013",
+      "broad-20261203-002",
+      "weekly-20261205-001",
+      "weekly-20261205-002",
+      "weekly-20261209-001",
+      "weekly-20261209-002"
     ]
   },
   {
@@ -71,24 +98,22 @@
     ]
   },
   {
-    "topic_id": "loop",
-    "source_count": 10,
+    "topic_id": "reliability",
+    "source_count": 8,
     "source_ids": [
-      "seed-004",
-      "backfill-20261202-004",
-      "backfill-20261202-006",
-      "backfill-20261202-007",
+      "seed-003",
+      "backfill-20261202-008",
       "backfill-20261202-011",
       "backfill-20261202-012",
-      "backfill-20261202-013",
-      "broad-20261203-002",
-      "weekly-20261205-001",
-      "weekly-20261205-002"
+      "broad-20261203-001",
+      "weekly-20261205-005",
+      "weekly-20261209-002",
+      "weekly-20261209-003"
     ]
   },
   {
     "topic_id": "test_automation",
-    "source_count": 7,
+    "source_count": 8,
     "source_ids": [
       "sdet-20261202-003",
       "backfill-20261202-002",
@@ -96,7 +121,21 @@
       "backfill-20261202-011",
       "broad-20261203-001",
       "broad-20261203-002",
-      "weekly-20261205-005"
+      "weekly-20261205-005",
+      "weekly-20261209-004"
+    ]
+  },
+  {
+    "topic_id": "rag",
+    "source_count": 7,
+    "source_ids": [
+      "seed-003",
+      "sdet-20261202-002",
+      "backfill-20261202-004",
+      "backfill-20261202-006",
+      "weekly-20261209-002",
+      "weekly-20261209-003",
+      "weekly-20261209-006"
     ]
   },
   {
@@ -112,25 +151,14 @@
     ]
   },
   {
-    "topic_id": "reliability",
-    "source_count": 6,
-    "source_ids": [
-      "seed-003",
-      "backfill-20261202-008",
-      "backfill-20261202-011",
-      "backfill-20261202-012",
-      "broad-20261203-001",
-      "weekly-20261205-005"
-    ]
-  },
-  {
     "topic_id": "debug",
-    "source_count": 4,
+    "source_count": 5,
     "source_ids": [
       "sdet-20261202-001",
       "sdet-20261202-005",
       "backfill-20261202-010",
-      "weekly-20261205-005"
+      "weekly-20261205-005",
+      "weekly-20261209-006"
     ]
   },
   {
@@ -141,16 +169,6 @@
       "backfill-20261202-010",
       "backfill-20261202-014",
       "weekly-20261205-003"
-    ]
-  },
-  {
-    "topic_id": "rag",
-    "source_count": 4,
-    "source_ids": [
-      "seed-003",
-      "sdet-20261202-002",
-      "backfill-20261202-004",
-      "backfill-20261202-006"
     ]
   },
   {
@@ -168,6 +186,13 @@
     "source_ids": [
       "sdet-20261202-001",
       "backfill-20261202-010"
+    ]
+  },
+  {
+    "topic_id": "model_training",
+    "source_count": 1,
+    "source_ids": [
+      "weekly-20261209-001"
     ]
   }
 ]
