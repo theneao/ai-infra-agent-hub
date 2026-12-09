@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: refresh-resources
+  group: hub-updates
   cancel-in-progress: false
 jobs:
   refresh:

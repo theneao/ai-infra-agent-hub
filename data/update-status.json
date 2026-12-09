@@ -71,7 +71,9 @@
       "SA"
     ],
     "approximate_hour": 8,
-    "next_scheduled_date": "2026-12-12"
+    "next_scheduled_date": "2026-12-12",
+    "runner": "github-actions",
+    "configuration_status": "workflow-installed-first-run-pending"
   },
   "last_successful_check_at": "2026-12-09",
   "search_window": {
@@ -206,5 +208,12 @@
       "id": "weekly-20261209-005",
       "changed": "AI测试开发岗位内容不足细分，unknown；不凭工具使用判Agent。"
     }
-  ]
+  ],
+  "maintenance_migration": {
+    "date": "2026-12-10",
+    "from": "ChatGPT定时维护",
+    "to": ".github/workflows/research.yml",
+    "requires_secret": "OPENAI_API_KEY",
+    "note": "不改变上次成功检查日期；工作流实测结果以Actions运行页为准。"
+  }
 }

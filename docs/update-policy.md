@@ -12,9 +12,10 @@
 
 ## 自动更新分工
 
-- GitHub Actions：刷新已收录项目 star 和最近 push 时间，校验记录并重新生成首页/月报；不负责跨站面经搜索。
-- 搜索任务：联网查找和核验新面经、学习库，更新 JSON 后重新生成 Markdown 并提交。任务需在仓库创建成功后配置，避免向不存在的仓库写入。
-- 任务每次提交需更新 `data/update-status.json`，包含 checked_at、added、failed_sources、notes。暂时无法访问的网站记录失败，不视作没有新文章。
+- GitHub Actions `research.yml`：每周三、周六北京时间08:00自动搜索公开面经/学习库，读取正文、按规则分类，校验后提交数据和生成文件。另保留 `refresh.yml` 于09:17刷新项目元数据。
+- 研究job只读仓库权限，使用仓库Secret `OPENAI_API_KEY` 运行模型；发布job独立持有写权限，只接收白名单JSON、校验并重新生成页面，不执行模型生成的脚本。最新main与研究起点不一致则停止，要求重新运行，绝不覆盖并发编辑。
+- 不再依赖ChatGPT定时任务。配置和手动运行见[Actions说明](github-actions.md)。
+- 每次搜索如实记录检查日期、新增、失败、候选和run_outcome；缺少密钥或检索整体失败时workflow报错，不冒充无新增，也不推进成功检查日期。
 
 ## 开发、测开与测评岗位
 

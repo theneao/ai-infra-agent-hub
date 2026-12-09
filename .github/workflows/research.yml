@@ -1,0 +1,114 @@
+name: Search and update AI interviews
+on:
+  schedule:
+    - cron: '0 0 * * 3,6' # Wed/Sat 08:00 Asia/Shanghai
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/research.yml'
+      - 'docs/action-prompt.md'
+      - 'scripts/discover.py'
+      - 'scripts/research_payload.py'
+permissions:
+  contents: read
+concurrency:
+  group: hub-updates
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Check model API configuration
+        env:
+          API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ -z "$API_KEY" ]; then
+            echo '::error::Add repository Actions secret OPENAI_API_KEY. Interview search cannot run without it; metadata refresh remains independent.'
+            exit 1
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Discover candidates with two search engines
+        run: python scripts/discover.py
+      - name: Read public sources and update structured data
+        uses: openai/codex-action@e64aa85d80294bf2ba31251fdcdf4ab86d64e1d6 # v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          sandbox: workspace-write
+          codex-args: '["--search"]'
+          prompt-file: docs/action-prompt.md
+          output-file: ${{ runner.temp }}/research-summary.md
+          effort: high
+      - name: Validate and package data only
+        run: |
+          # Refuse changed executable/configuration files before executing repository code.
+          git diff --exit-code -- scripts/ .github/ .gitignore data/directions.json data/search-sources.json docs/update-policy.md docs/search-sources.md docs/action-prompt.md docs/github-actions.md
+          python - <<'PYGUARD'
+          import subprocess
+          from pathlib import PurePosixPath
+          names = subprocess.check_output(['git', 'ls-files', '--others', '--exclude-standard', '-z']).decode().split('\0')
+          for name in filter(None, names):
+              path = PurePosixPath(name)
+              if not (path.parts[0] == 'companies' and path.suffix == '.md'):
+                  raise SystemExit('Unexpected untracked file: ' + name)
+          PYGUARD
+          rm -rf scripts/__pycache__
+          python scripts/research_payload.py export
+      - uses: actions/upload-artifact@v4
+        with:
+          name: researched-data
+          path: .pipeline/payload/
+          retention-days: 14
+          if-no-files-found: error
+      - name: Publish run summary
+        env:
+          SUMMARY: ${{ runner.temp }}/research-summary.md
+        run: cat "$SUMMARY" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: discovery-evidence
+          path: .pipeline/discovery.json
+          retention-days: 14
+          if-no-files-found: ignore
+  publish:
+    needs: research
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: researched-data
+          path: .pipeline/payload/
+      - name: Verify original head and import allowed data
+        run: python scripts/research_payload.py import
+      - name: Refresh real GitHub metadata and render every index
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/update.py --refresh
+      - name: Check final data and computed counts
+        run: python scripts/research_payload.py verify
+      - name: Commit and push without overwriting concurrent work
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md data/ interviews/ companies/ docs/hot-questions.md docs/history-index.md docs/direction-index.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore: search AI interviews and update learning hub'
+          git push origin HEAD:main

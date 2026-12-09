@@ -219,4 +219,4 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
 
 ## 更新方式
 
-每周三、周六更新。北京时间上午8点前后搜索面经，09:17由 GitHub Actions 刷新项目热度。按月归档，同月持续更新。详见[更新规则](docs/update-policy.md)。
+每周三、周六更新。GitHub Actions 在北京时间08:00自动搜索面经、核验分类并提交，09:17刷新项目热度。配置见[Actions说明](docs/github-actions.md)。按月归档，同月持续更新。详见[更新规则](docs/update-policy.md)。
