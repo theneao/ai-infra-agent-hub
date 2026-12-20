@@ -18,26 +18,48 @@ jobs:
   research:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      review: ${{ steps.mode.outputs.review }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 1
           persist-credentials: false
-      - name: Check model API configuration
+      - name: Select review mode
+        id: mode
         env:
           API_KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
           if [ -z "$API_KEY" ]; then
-            echo '::error::Add repository Actions secret OPENAI_API_KEY. Interview search cannot run without it; metadata refresh remains independent.'
-            exit 1
+            echo 'review=false' >> "$GITHUB_OUTPUT"
+            echo '::warning::OPENAI_API_KEY missing. Discovery only. Review and publication skipped.'
+          else
+            echo 'review=true' >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Discover candidates with two search engines
         run: python scripts/discover.py
+      - name: Report unverified discovery without publishing
+        if: steps.mode.outputs.review == 'false'
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          rows = json.loads(Path('.pipeline/discovery.json').read_text())['results']
+          failed = sum(row['status'] == 'failed' for row in rows)
+          urls = {r['url'] for row in rows for r in row['results'] if r.get('url')}
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              print('## 仅检索候选，未核验或发布', file=summary)
+              print(f'共 {len(rows)} 次查询，失败 {failed} 次，返回 {len(urls)} 个不同链接（含历史链接及学习资料）。', file=summary)
+              print('详见 discovery-evidence。未配置 OPENAI_API_KEY，保留原成功检查日期和榜单。', file=summary)
+          if failed == len(rows):
+              raise SystemExit('All discovery requests failed. See discovery-evidence.')
+          PY
       - name: Read public sources and update structured data
+        if: steps.mode.outputs.review == 'true'
         uses: openai/codex-action@e64aa85d80294bf2ba31251fdcdf4ab86d64e1d6 # v1
         with:
           openai-api-key: ${{ secrets.OPENAI_API_KEY }}
@@ -47,6 +69,7 @@ jobs:
           output-file: ${{ runner.temp }}/research-summary.md
           effort: high
       - name: Validate and package data only
+        if: steps.mode.outputs.review == 'true'
         run: |
           # Refuse changed executable/configuration files before executing repository code.
           git diff --exit-code -- scripts/ .github/ .gitignore data/directions.json data/search-sources.json docs/update-policy.md docs/search-sources.md docs/action-prompt.md docs/github-actions.md
@@ -62,12 +85,14 @@ jobs:
           rm -rf scripts/__pycache__
           python scripts/research_payload.py export
       - uses: actions/upload-artifact@v4
+        if: steps.mode.outputs.review == 'true'
         with:
           name: researched-data
           path: .pipeline/payload/
           retention-days: 14
           if-no-files-found: error
       - name: Publish run summary
+        if: steps.mode.outputs.review == 'true'
         env:
           SUMMARY: ${{ runner.temp }}/research-summary.md
         run: cat "$SUMMARY" >> "$GITHUB_STEP_SUMMARY"
@@ -80,6 +105,7 @@ jobs:
           if-no-files-found: ignore
   publish:
     needs: research
+    if: needs.research.outputs.review == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:

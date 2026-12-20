@@ -7,13 +7,13 @@
 | [Search and update AI interviews](../.github/workflows/research.yml) | Bing RSS与DuckDuckGo公开检索 + Codex实时搜索核验；更新JSON、全部索引并提交main | 每周三、六北京时间08:00 |
 | [Refresh learning resources](../.github/workflows/refresh.yml) | 真实star/pushed_at刷新、校验和报告生成 | 每周三、六北京时间09:17 |
 
-## 一次性配置
+## 启用正文核验和自动发布
 
 在仓库 **Settings → Secrets and variables → Actions → New repository secret** 添加 `OPENAI_API_KEY`，值为具有模型API访问和可用额度的OpenAI项目API Key。
 ChatGPT订阅和浏览器登录不会自动给Actions提供API权限。不要把密钥提交到仓库、Issue或日志。
 
 添加后进入 **Actions → Search and update AI interviews → Run workflow → main**。模型使用Codex默认模型，API调用按实际用量计费；单轮research最多45分钟。
-缺少Secret时搜索workflow明确失败，旧资料保留，独立元数据workflow仍可运行。首次启用必须查看一次实际运行结果；仅提交workflow不代表面经采集已经成功。
+未配置密钥时仍运行两引擎搜索，结果保存在运行页的 `discovery-evidence` 中。此时成功仅表示检索步骤完成，跳过正文核验与发布，保留上次成功核验日期。全部查询失败时任务报错并保留诊断记录。首次启用必须查看一次实际运行结果；仅提交workflow不代表面经采集已经成功。
 
 ## 执行与结果
 
