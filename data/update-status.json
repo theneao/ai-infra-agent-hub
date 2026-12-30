@@ -24,7 +24,7 @@
     "cron_utc": "17 1 * * 3,6",
     "first_run": "success"
   },
-  "total_interview_sources": 43,
+  "total_interview_sources": 67,
   "search_observations": [
     {
       "platform": "牛客",
@@ -80,7 +80,7 @@
     "previous_check": "2026-12-05",
     "overlap_start": "2026-11-28",
     "window_end": "2026-12-09",
-    "historical_start": "2026-06-01"
+    "historical_start": "2026-01-01"
   },
   "added_by_primary_direction": {
     "model": 1,
@@ -110,16 +110,21 @@
     "system2_search_query"
   ],
   "coverage": {
-    "known_companies": 18,
+    "known_companies": 23,
     "unnamed_company_groups": 5,
     "coverage_months": {
+      "2026-01": 2,
+      "2026-02": 3,
+      "2026-03": 2,
+      "2026-04": 6,
+      "2026-05": 3,
       "2026-06": 5,
-      "2026-07": 3,
-      "2026-08": 4,
-      "2026-09": 7,
-      "2026-10": 2,
+      "2026-07": 4,
+      "2026-08": 6,
+      "2026-09": 10,
+      "2026-10": 3,
       "2026-11": 10,
-      "2026-12": 7
+      "2026-12": 8
     },
     "unknown_date_sources": 5
   },
@@ -215,5 +220,104 @@
     "to": ".github/workflows/research.yml",
     "requires_secret": "OPENAI_API_KEY",
     "note": "不改变上次成功检查日期；工作流实测结果以Actions运行页为准。"
+  },
+  "last_backfill": {
+    "checked_at": "2026-12-30",
+    "scope": "全年历史补录，保留此前例行检查时间和增量起点",
+    "added": 24,
+    "by_role": {
+      "development": 18,
+      "sdet": 6
+    },
+    "by_direction": {
+      "model": 9,
+      "agent": 13,
+      "evaluation": 10,
+      "application": 6,
+      "platform": 1,
+      "infra": 2
+    },
+    "observations": [
+      "两引擎补搜，新增均为牛客公开整理内容",
+      "小红书站点检索未找到可核验新增，脉脉命中已收录帖子，CSDN未确认独立新增",
+      "多篇牛客链接仅导航或无法访问，未纳入统计"
+    ],
+    "topic_changes": [
+      {
+        "topic_id": "evaluation",
+        "source_count": 25,
+        "delta": 8
+      },
+      {
+        "topic_id": "systems",
+        "source_count": 19,
+        "delta": 4
+      },
+      {
+        "topic_id": "memory",
+        "source_count": 18,
+        "delta": 5
+      },
+      {
+        "topic_id": "tools",
+        "source_count": 17,
+        "delta": 6
+      },
+      {
+        "topic_id": "loop",
+        "source_count": 16,
+        "delta": 4
+      },
+      {
+        "topic_id": "rag",
+        "source_count": 13,
+        "delta": 6
+      },
+      {
+        "topic_id": "reliability",
+        "source_count": 10,
+        "delta": 2
+      },
+      {
+        "topic_id": "test_automation",
+        "source_count": 10,
+        "delta": 2
+      },
+      {
+        "topic_id": "debug",
+        "source_count": 8,
+        "delta": 3
+      },
+      {
+        "topic_id": "model_training",
+        "source_count": 8,
+        "delta": 7
+      },
+      {
+        "topic_id": "performance",
+        "source_count": 6,
+        "delta": 0
+      },
+      {
+        "topic_id": "parallel",
+        "source_count": 5,
+        "delta": 1
+      },
+      {
+        "topic_id": "kv",
+        "source_count": 4,
+        "delta": 1
+      },
+      {
+        "topic_id": "correctness",
+        "source_count": 2,
+        "delta": 0
+      },
+      {
+        "topic_id": "vision",
+        "source_count": 1,
+        "delta": 1
+      }
+    ]
   }
 }

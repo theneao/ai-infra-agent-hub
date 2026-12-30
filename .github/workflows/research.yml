@@ -79,7 +79,7 @@ jobs:
           names = subprocess.check_output(['git', 'ls-files', '--others', '--exclude-standard', '-z']).decode().split('\0')
           for name in filter(None, names):
               path = PurePosixPath(name)
-              if not (path.parts[0] == 'companies' and path.suffix == '.md'):
+              if not (path.parts[0] in ('companies', 'interviews') and path.suffix == '.md'):
                   raise SystemExit('Unexpected untracked file: ' + name)
           PYGUARD
           rm -rf scripts/__pycache__

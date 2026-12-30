@@ -56,9 +56,11 @@ def main():
     domains += [rotation[(start+i)%len(rotation)] for i in range(3)]
     queries=[f'site:{domain} {role} after:{overlap.isoformat()}' for domain in domains]
     queries += ['AI平台 MLOps AI应用 大模型研发 面经 after:'+overlap.isoformat(),'vLLM SGLang 推理框架 学习 源码 GitHub', 'AI Infra Agent 测开 SDET 面经 2026']
+    month = today.toordinal() % min(12, (today.year-2026)*12+today.month) + 1
+    queries += [f'site:nowcoder.com "2026 年 {month} 月" {term} 面经' for term in ("大模型算法", "AI 测试开发", "AI Infra", "Agent 开发")]
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         results=list(pool.map(search,[(engine,q) for q in queries for engine in ['bing','duckduckgo']]))
-    out={'checked_at':today.isoformat(),'previous_success':previous,'overlap_start':overlap.isoformat(),'historical_start':'2026-06-01','results':results}
+    out={'checked_at':today.isoformat(),'previous_success':previous,'overlap_start':overlap.isoformat(),'historical_start':'2026-01-01','results':results}
     (ROOT/'.pipeline').mkdir(exist_ok=True)
     (ROOT/'.pipeline/discovery.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps({'queries':len(results),'failures':sum(x['status']=='failed' for x in results)},ensure_ascii=False))

@@ -14,7 +14,7 @@ def read(name):
 def write(name, text):
     path = ROOT / name
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding='utf-8')
+    path.write_text(text.rstrip() + '\n', encoding='utf-8')
 def clean_url(url):
     u = urlsplit(url)
     if u.scheme != 'https' or not u.netloc:
@@ -106,7 +106,7 @@ def render(resources, interviews):
 
 AI相关开发、测试、测开与评测面经，先宽搜，再依正文归类：Infra、Agent、AI平台、应用/RAG、模型训练及评测。原岗位名称与内容方向独立，多方向可交叉；来源总数去重。
 
-[方向分类](docs/direction-index.md) · [学习路线](docs/learning-path.md) · [收录规则](docs/update-policy.md) · [面经月报](interviews/README.md) · [公司分类](companies/README.md) · [总热门问题](docs/hot-questions.md) · [六月至今索引](docs/history-index.md) · [来源与检索](docs/search-sources.md) · [原始数据](data/)
+[方向分类](docs/direction-index.md) · [学习路线](docs/learning-path.md) · [收录规则](docs/update-policy.md) · [面经月报](interviews/README.md) · [公司分类](companies/README.md) · [总热门问题](docs/hot-questions.md) · [年初至今索引](docs/history-index.md) · [来源与检索](docs/search-sources.md) · [原始数据](data/)
 
 ## 推理框架学习资料
 
@@ -118,7 +118,7 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
         for x in sorted((x for x in resources if x['category']==category), key=lambda x:-x['stars']):
             header += f"| [{x['repo']}]({x['url']}) | {x['stars']:,} | {x['checked_at']} | {cell(x['learn'])} |\n"
         header += '\n'
-    header += '## 最近发现的面经\n\n按收录发现时间排序；旧文章新收录不代表近期面试。日期未知明确留空。\n\n'
+    header += '## 最近发现的面经\n\n按整篇面经收录，保留算法、编程和通用开发题。按收录发现时间排序；旧文章新收录不代表近期面试。日期未知明确留空。\n\n'
     for track in tracks():
         for role in ('development', 'quality', 'unknown'):
             items = [x for x in interviews if has_direction(x, track) and role_group(x) == role]
@@ -130,13 +130,14 @@ star 为最近核验快照；组内按 star 降序。生产框架适合源码对
     header += '\n## 更新方式\n\n每周三、周六更新。GitHub Actions 在北京时间08:00搜索面经候选，配置密钥后自动核验、分类并提交，09:17刷新项目热度。配置见[Actions说明](docs/github-actions.md)。按月归档，同月持续更新。详见[更新规则](docs/update-policy.md)。\n'
     write('README.md', header)
     render_reports(interviews)
-    months = sorted({x['discovered_at'][:7] for x in interviews}, reverse=True)
-    write('interviews/README.md', '# 面经月报索引\n\n按发现月份归档，非面试发生月份。\n\n' + ''.join(f'- [{m}]({m}.md)\n' for m in months))
+    archive = lambda x: (x.get('coverage_date') or '日期未明')[:7]
+    months = sorted({archive(x) for x in interviews}, key=lambda m: '' if m=='日期未明' else m, reverse=True)
+    write('interviews/README.md', '# 面经月报索引\n\n按面试日、原帖日或注明的报道日归档。日期未明单列。\n\n' + ''.join(f'- [{m}]({m}.md)\n' for m in months))
     for month in months:
-        text = f'# {month} AI 开发 / 测试面经\n\n历史补录以实际面试日期为准；真实性为作者自述，核验只确认页面内容。\n\n'
+        text = f'# {month} AI 开发 / 测试面经\n\n优先按面试日归档，其次采用原帖日或注明的报道日。合集按代表小节计一次。日期证据见[历史索引](../docs/history-index.md)。\n\n'
         for track in tracks():
             for role in ('development', 'quality', 'unknown'):
-                items = [x for x in interviews if has_direction(x, track) and role_group(x) == role and x['discovered_at'].startswith(month)]
+                items = [x for x in interviews if has_direction(x, track) and role_group(x) == role and archive(x) == month]
                 if not items:
                     continue
                 text += '## ' + group_title(track, role) + '\n\n'
@@ -187,7 +188,7 @@ def hot_table(items, topics, limit=None):
         out+=f"| {t['title']} | {len(hits)} | {first} | {len(hits)-first} | {previews} | {t['question']} |\n"
     return out+'\n'
 
-METHOD = """方向按正文可多选，单篇可出现在多个方向页，方向分组数量不能相加当总来源数。原岗位名称与内容方向独立，分类依据随来源展示。统计窗口：2026-06-01起，截至回补状态文件记载日期。按已读来源的人工主题标注计算，每来源每主题最多1次，显式转载剔除；仅摘要、日期不明、窗口外不进榜。二次报道日期入窗的来源单独标明，不能据此认定原帖年份。未证实的潜在转载仍可能重叠。榜单是本站样本的来源篇数，含亲历自述与其他/整理稿，不是独立面试场次或全网概率；公开预览列是前两类的子集，不能相加。只有至少2篇才称重复/热门主题。问题与复习建议为编辑归纳，不是逐字真题或公司标准答案。
+METHOD = """方向按正文可多选，单篇可出现在多个方向页，方向分组数量不能相加当总来源数。原岗位名称与内容方向独立，分类依据随来源展示。统计窗口：2026-01-01起，截至回补状态文件记载日期。按已读来源的人工主题标注计算，每来源每主题最多1次，显式转载剔除；仅摘要、日期不明、窗口外不进榜。二次报道日期入窗的来源单独标明，不能据此认定原帖年份。未证实的潜在转载仍可能重叠。榜单是本站样本的来源篇数，含亲历自述与其他/整理稿，不是独立面试场次或全网概率；公开预览列是前两类的子集，不能相加。只有至少2篇才称重复/热门主题。问题与复习建议为编辑归纳，不是逐字真题或公司标准答案。
 
 """
 
@@ -234,10 +235,10 @@ def render_reports(interviews):
         group = [x for x in interviews if has_direction(x, d)]
         direction_index += '## ' + definition['title'] + f'（{len(group)}篇）\n\n' + definition['scope'] + '\n\n' + table(group)
     write('docs/direction-index.md', direction_index)
-    history='# 2026年六月至今：历史月份索引\n\n'
-    history+='这份索引按coverage_date归类，发现月月报仍保留。面试日期优先，其次原帖日期，再次明确标注的二次报道日期；后者原帖年份可能未核验。原帖日期未知不伪造。\n\n'
+    history='# 2026年初至今：历史月份索引\n\n'
+    history+='这份索引按coverage_date归类，月报保留发现日期。面试日期优先，其次原帖日期，再次明确标注的二次报道日期；后者原帖年份可能未核验。原帖日期未知不伪造。\n\n'
     end=read('data/backfill-status.json')['window_end']
-    month='2026-06'
+    month=read('data/backfill-status.json')['window_start'][:7]
     while month<=end[:7]:
         found=[x for x in items if x['coverage_date'].startswith(month)]
         history+=f'## {month}（{len(found)}条）\n\n'

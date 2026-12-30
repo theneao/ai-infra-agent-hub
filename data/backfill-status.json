@@ -1,10 +1,10 @@
 {
-  "window_start": "2026-06-01",
-  "window_end": "2026-12-09",
-  "checked_at": "2026-12-09",
-  "added": 3,
-  "total_sources": 43,
-  "coverage_note": "公开网页集中回补，非全网穷尽；按coverage_date（面试日期优先，其次原帖日期，再次明确标注的二次报道日期）建立月份索引。日期不明单列。",
+  "window_start": "2026-01-01",
+  "window_end": "2026-12-30",
+  "checked_at": "2026-12-30",
+  "added": 24,
+  "total_sources": 67,
+  "coverage_note": "公开网页集中回补，非全网穷尽；按coverage_date（面试日期优先，其次原帖日期，再次明确标注的二次报道日期）建立月份索引。日期不明单列。 合集选一个代表小节，以该节面试日归档，整篇只计一次。",
   "pending": [
     {
       "title": "字节9.3 Agent开发一面",

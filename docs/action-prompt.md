@@ -9,7 +9,7 @@
 读取 .pipeline/discovery.json：这是本轮两个公开搜索引擎的尝试记录，包含失败，不代表已核验正文。
 使用内置实时 web search 继续检索和打开公开来源正文。网络 shell 被限制时，不请求提权、不绕过，改用内置 web search；仍不可读的候选单列并记录原因。
 
-维护2026-06-01起历史窗口，上次成功检查以来增量优先，重叠7天、补齐旧候选。以 Asia/Shanghai 的本轮日期更新 window_end/checked_at。
+维护2026-01-01起历史窗口，上次成功检查以来增量优先，重叠7天、补齐旧候选。以 Asia/Shanghai 的本轮日期更新 window_end/checked_at。
 先宽搜所有AI相关开发、研发、后端、前端、全栈、测试、测开、QA、SDET及评测工程岗位，不要求标题含Agent/Infra；每轮尝试牛客、小红书、脉脉，再轮换知乎、B站、公众号、掘金、CSDN、一亩三分地、LeetCode Discuss、Reddit、GitHub和个人博客。
 发现结果不等于可收录：只依据真实读到的公开正文或公开预览提取短摘要，禁止凭关键词猜主题、题目、岗位或年份。登录、付费、反爬不绕过。
 区分亲历自述、面试官记录、二次整理、公开预览和仅摘要；摘要候选只放backfill-status.pending，不进入主库/热门统计。
@@ -31,3 +31,5 @@ update-status必须记录实际added、total_interview_sources、search_observat
 backfill-status同步日期、总数、pending和已解决候选；未知年份可收录为参考但不入榜。
 运行 `python scripts/update.py` 做schema校验和生成检查；不要调用 --refresh（另一个job持有只供元数据刷新使用的GitHub token）。
 最后简要汇报：方向/岗位新增，月份和公司覆盖，热门变化，失败和限制；不要声称已经提交（由发布job完成）。
+
+按整篇面经判断相关性。明确的大模型、AI Infra 等岗位，或实质涉及 AI 工程的项目经历均可收录。保留同篇的编程、算法、数据库、网络和通用开发问题，不要求逐题分类或每题涉及 AI。方向不明可标 unknown，主题只归纳读到的内容。合集可补充其他小节的通用题，注明日期，按一个代表小节归档，全篇只计一次。
